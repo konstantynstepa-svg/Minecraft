@@ -1,0 +1,12 @@
+{
+	id: "4F15FAD785DE33F8"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{ item: "loot_n_explore:espresso" }
+		{ item: "loot_n_explore:forrest_spirit" }
+		{ item: "loot_n_explore:vital_drink" }
+		{ item: "loot_n_explore:wizards_elixir" }
+	]
+	title: "&6Награда особых боевых напитков"
+}

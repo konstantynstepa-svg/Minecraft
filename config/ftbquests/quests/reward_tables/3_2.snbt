@@ -1,0 +1,13 @@
+{
+	id: "24D3950725561258"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{ item: "dungeonnowloading:durite_cluster", weight: 0.8f }
+		{ count: 3, item: "dungeonnowloading:redstone_core" }
+		{ count: 3, item: "dungeonnowloading:redstone_circuit" }
+		{ count: 3, item: "dungeonnowloading:redstone_suppressor" }
+		{ count: 3, item: "dungeonnowloading:redstone_chip" }
+	]
+	title: "&3Двойственная награда"
+}

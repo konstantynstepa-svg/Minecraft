@@ -1,0 +1,47 @@
+{
+  "itemGroup.more_rpg_classes.general": "МРПГКлассов",
+
+  "effect.more_rpg_classes.molten_armor": "Расколотая броня",
+  "effect.more_rpg_classes.molten_armor.description": "Уменьшает броню, твёрдость брони и наносит урон цели, если она имеет очки брони.",
+  "effect.more_rpg_classes.stun": "Оглушение",
+  "effect.more_rpg_classes.stun.description": "Мешает передвежению и действиям.",
+  "effect.more_rpg_classes.frozen_solid": "Ледяная твердыня",
+  "effect.more_rpg_classes.frozen_solid.description": "Цель не может двигаться, атаковать или прыгать, также она получает дополнительный урон при попадании во время активного эффекта.",
+  "effect.more_rpg_classes.fear": "Страх",
+  "effect.more_rpg_classes.fear.description": "Уменьшает урон от атак.",
+  "effect.more_rpg_classes.collected_soul": "Сборщик душ",
+  "effect.more_rpg_classes.collected_soul.description": "Увеличивает силу умений души за каждый заряд.",
+  "effect.more_rpg_classes.grievous_wounds": "Страшные раны",
+  "effect.more_rpg_classes.grievous_wounds.description": "Уменьшает исцеление и увеличивает входящий урон.",
+  "effect.more_rpg_classes.frosted": "Замороженный",
+  "effect.more_rpg_classes.frosted.description": "Уменьшает скорость передвежения.",
+  "effect.more_rpg_classes.bleeding": "Кровотечение",
+  "effect.more_rpg_classes.bleeding.description": "Наносит постепенный урон со временем.",
+
+  "item.more_rpg_classes.aqua_stone": "Руна воды",
+  "item.more_rpg_classes.terra_stone": "Руна земли",
+  "item.more_rpg_classes.storm_stone": "Руна воздуха",
+  "item.more_rpg_classes.polar_bear_fur": "Белый медвежий мех",
+  "item.more_rpg_classes.wolf_fur": "Волчий мех",
+  "item.more_rpg_classes.hardened_leather": "Закалённая кожа",
+
+  "death.attack.mrpgc.bleeding": "%1$s умер от кровопотери",
+  "death.attack.mrpgc.molten": "%1$s сплавился от расколотой брони",
+
+  "attribute.name.generic.more_rpg_classes.rage_modifier": "Силы умений ярости",
+  "attribute.name.generic.more_rpg_classes.arcane_fuse_modifier": "Арканового запала",
+  "attribute.name.generic.more_rpg_classes.lifesteal_modifier": "Вампиризма",
+  "attribute.name.generic.more_rpg_classes.damage_reflect_modifier": "Отражения урона",
+
+  "advancements.more_rpg_content.root.title": "Много РПГ контента!",
+  "advancements.more_rpg_content.root.description": "Исследуйте различные пути, по которым вы можете пойти!",
+
+  "enchantment.more_rpg_classes.elemental" : "Сила стихий",
+  "enchantment.more_rpg_classes.elemental.desc" : "Увеличивает урон, наносимый всеми видами стихийных умений.",
+  "enchantment.more_rpg_classes.air_mastery" : "Сила воздуха",
+  "enchantment.more_rpg_classes.air_mastery.desc" : "Увеличивает урон, наносимый умениями воздуха.",
+  "enchantment.more_rpg_classes.earth_mastery" : "Сила земли",
+  "enchantment.more_rpg_classes.earth_mastery.desc" : "Увеличивает урон, наносимый умениями земли.",
+  "enchantment.more_rpg_classes.water_mastery" : "Сила воды",
+  "enchantment.more_rpg_classes.water_mastery.desc" : "Увеличивает урон, наносимый умениями воды."
+}

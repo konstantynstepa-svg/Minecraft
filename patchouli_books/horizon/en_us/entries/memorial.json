@@ -1,0 +1,26 @@
+{
+    "name": "Мемориал",
+    "icon": "betternether:pig_statue_respawner",
+    "read_by_default": true,
+    "category": "patchouli:info",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Здесь звучит $(#F0F000)$(bold)дань$() уважения $(italic)$(#AA00AA)великим$() героям, чьё щедрое $(#FF5555)$(bold)сердце$() и несметные $(#F0F000)$(bold)богатства$() стали опорой всего $(#00AA00)мира$()..."
+        },
+        {
+            "type": "text",
+            "title": "Память",
+            "text": "$(italic)$(#55FF55)Ino$() $(italic)2250₽$()$(br)$(italic)$(#CECACA)Malamut$() $(italic)1910₽$()$(br)$(italic)$(#FF55FF)Rein1$() $(italic)1900₽$()$(br)$(italic)$(#FFAA00)Akefu$() $(italic)1620₽$()$(br)$(italic)$(#AA00AA)El3onorrra$() $(italic)1549₽$()$(br)$(italic)$(#AA00AA)Yar1121$() $(italic)1400₽$()$(br)$(italic)$(#2CBAA8)Рон Айлонд$() $(italic)751₽$()$(br)$(italic)$(#B4684D)Madgod$() $(italic)650₽$()$(br)$(italic)$(#55FFFF)Shenu$() $(italic)450₽$()$(br)$(italic)$(#00AA00)Islam token$() $(italic)400₽$()$(br)$(italic)$(#5555FF)Wisersmile1$() $(italic)400₽$()$(br)$(italic)$(#FF5555)NeTher31_serw$() $(italic)300₽$()$(br)$(italic)$(#0000AA)Trisstiz$() $(italic)300₽$()$(br)$(italic)$(#8C6D18)Максим Алек...$() $(italic)300₽$()$(br)$(italic)$(#373501)Даниил Сташе...$() $(italic)200₽$()"
+        },
+        {
+            "type": "text",
+            "title": "Память",
+            "text": "$(italic)$(#aa00ff)Jeas$() $(italic)200₽$()$(br)$(italic)$(#47A036)Чубурек$() $(italic)119₽$()$(br)$(italic)$(#AAAAAA)Социальное Дно$() $(italic)100₽$()$(br)$(italic)$(#E3D4D1)Chel_topor$() $(italic)100₽$()$(br)$(italic)$(#414040)Аманжол$() $(italic)100₽$()$(br)$(italic)$(#21497B)??????$() $(italic)100₽$()$(br)$(italic)$(#660F05)Денис Юхимчук$() $(italic)100₽$()$(br)$(italic)$(#261731)Молочный зубик$() $(italic)50₽$()$(br)$(italic)$(#2D6622)Mitaby$() $(italic)50₽$()$(br)$(italic)$(#E8CA6F)Toriks 21$() $(italic)50₽$()$(br)$(italic)$(#04280D)Pupazalypa$() $(italic)50₽$()$(br)$(italic)$(#555555)Grystnich$() $(italic)41₽$()$(br)$(italic)$(#443A3B)Sh1qNose$() $(italic)10₽$()"
+        },
+        {
+            "type": "empty",
+            "draw_filler": false
+        }
+    ]
+}

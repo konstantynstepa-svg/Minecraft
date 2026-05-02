@@ -1,0 +1,45 @@
+ {
+    "name": "Испорченные",
+    "icon": "rottencreatures:dead_beard_head",
+    "read_by_default": true,
+    "category": "patchouli:mobs",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Некоторые испорченные $(#47A036)$(bold)создания$() $(#DDD605)$(underline)очень редки$()...$(br2)Среди них — $(#5555FF)ледниковый охотник$(), $(#B4684D)мумия$(), $(#00AA00)мёртвая борода$() и $(#00AAAA)бессмертный$()...$(br2)Эти зомби $(#AA0000)встречаются$() не так уж часто..."
+        },
+        {
+            "type": "entity",
+            "entity": "rottencreatures:glacial_hunter",
+            "scale": 0.8,
+            "name": "Ледниковый охотник",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(), $(#FFAA00)использует копьё$() и $(#555555)$(italic)замедляет$()."
+        },
+        {
+            "type": "entity",
+            "entity": "rottencreatures:mummy",
+            "scale": 0.8,
+            "name": "Мумия",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(), $(#B4684D)$(strike)призывает скарабеев$() и $(#DDD605)$(italic)истощаеи$()."
+        },
+        {
+            "type": "entity",
+            "entity": "rottencreatures:dead_beard",
+            "scale": 0.7,
+            "name": "Мёртвая борода",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(),  $(#21497B)$(underline)зовёт слуг$() и $(#FF5555)$(italic)взрывается$()."
+        },
+        {
+            "type": "entity",
+            "entity": "rottencreatures:immortal",
+            "scale": 0.8,
+            "name": "Бессмертный",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(), $(#55FF55)$(bold)регенерирует$() и $(#00AAAA)$(italic)электризует$()."
+        },
+        {
+            "type": "text",
+            "title": "В общем!",
+            "text": "Охотник встречается в $(#21497B)$(bold)снегах$(), содержит $(#AAAAAA)$(italic)треску$() да $(#B4684D)$(italic)кожу$(). Мумия обитает в $(#DEB12D)$(bold)пустынях$(), содержит $(#DDD605)$(italic)золото$() и $(#CECACA)$(italic)бумагу$().$(br2)Борода появляется на $(#EB7114)$(bold)пляже$(), содержит $(#AA0000)$(italic)сундук$(). А бессмертный приходит во $(#00AAAA)$(bold)время грозы$(), держа при себе $(#5555FF)$(italic)трезубец$()..."
+        }
+    ]
+}

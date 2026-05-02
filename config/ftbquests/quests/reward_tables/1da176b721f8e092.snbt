@@ -1,0 +1,12 @@
+{
+	id: "1DA176B721F8E092"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{ item: "loot_n_explore:frostmonarch_upgrade_smithing_template" }
+		{ item: "loot_n_explore:wither_upgrade_smithing_template" }
+		{ item: "loot_n_explore:dragon_upgrade_smithing_template" }
+		{ item: "loot_n_explore:guardian_upgrade_smithing_template" }
+	]
+	title: "&bЗамёрзшая награда шаблонов"
+}

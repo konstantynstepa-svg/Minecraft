@@ -1,0 +1,22 @@
+{
+  "scarecrowsterritory.item_group": "Территория пугал",
+  "scarecrowsterritory.block.black_scarecrow": "Чёрное пугало",
+  "scarecrowsterritory.block.blue_scarecrow": "Синее пугало",
+  "scarecrowsterritory.block.brown_scarecrow": "Коричневое пугало",
+  "scarecrowsterritory.block.cyan_scarecrow": "Бирюзовое пугало",
+  "scarecrowsterritory.block.gray_scarecrow": "Серое пугало",
+  "scarecrowsterritory.block.green_scarecrow": "Зелёное пугало",
+  "scarecrowsterritory.block.light_blue_scarecrow": "Голубое пугало",
+  "scarecrowsterritory.block.light_gray_scarecrow": "Светло-серое пугало",
+  "scarecrowsterritory.block.lime_scarecrow": "Лаймовое пугало",
+  "scarecrowsterritory.block.magenta_scarecrow": "Пурпурное пугало",
+  "scarecrowsterritory.block.orange_scarecrow": "Оранжевое пугало",
+  "scarecrowsterritory.block.pink_scarecrow": "Розовое пугало",
+  "scarecrowsterritory.block.primitive_scarecrow": "Фиолетовое пугало",
+  "scarecrowsterritory.block.red_scarecrow": "Красное пугало",
+  "scarecrowsterritory.block.white_scarecrow": "Белое пугало",
+  "scarecrowsterritory.block.yellow_scarecrow": "Жёлтое пугало",
+  "scarecrowsterritory.primitive_scarecrow.info.spawners": "Удерживает рассадники в области %1$d блоков активированными.",
+  "scarecrowsterritory.primitive_scarecrow.info.passive": "Удерживает появление пассивных существ в области %1$d блоков.",
+  "scarecrowsterritory.primitive_scarecrow.info.both": "Удерживает рассадники в области %1$d блоков активированными и позволяет появляться пассивным существам в области %2$d блоков."
+}

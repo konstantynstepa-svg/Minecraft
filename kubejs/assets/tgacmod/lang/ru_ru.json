@@ -1,0 +1,272 @@
+{
+  "item.tgacmod.fire_infused_powder": "Порошок огня",
+  "item.tgacmod.frost_infused_powder": "Порошок холода",
+  "item.tgacmod.arcane_infused_powder": "Порошок арканы",
+  "item.tgacmod.holy_infused_powder": "Порошок исцеления",
+  "item.tgacmod.lightning_infused_powder": "Порошок молнии",
+  "item.tgacmod.soul_infused_powder": "Порошок души",
+  "item.tgacmod.force_infused_powder": "Порошок",
+
+
+  "item.tgacmod.fire_absorbing_amalgamate": "Огнеупорная ртуть",
+  "item.tgacmod.magic_absorbing_amalgamate": "Волшебноупорная ртуть",
+  "item.tgacmod.shock_absorbing_amalgamate": "Шоковоупорная ртуть",
+  "item.tgacmod.projectile_absorbing_amalgamate": "Дальнеупорная ртуть",
+  "item.tgacmod.sharpness_absorbing_amalgamate": "Остроупорная ртуть",
+
+  "item.tgacmod.strength_infused_substance": "Осколок силы",
+  "item.tgacmod.fire_infused_substance": "Осколок огня",
+  "item.tgacmod.frost_infused_substance": "Осколок холода",
+  "item.tgacmod.arcane_infused_substance": "Осколок арканы",
+  "item.tgacmod.holy_infused_substance": "Осколок исцеления",
+  "item.tgacmod.lightning_infused_substance": "Осколок молнии",
+  "item.tgacmod.soul_infused_substance": "Осколок души",
+  "item.tgacmod.impact_infused_substance": "Осколок дальности",
+
+
+  "item.tgacmod.power_infused_catalyst": "Катализатор силы",
+  "item.tgacmod.astral_infused_catalyst": "Катализатор шанса",
+  "item.tgacmod.haste_infused_catalyst": "Катализатор ускорения",
+  "item.tgacmod.quickness_infused_catalyst": "Катализатор скорости",
+
+
+
+  "effect.tgacmod.fire_endurance": "Выдержка огня",
+  "effect.tgacmod.frost_endurance": "Выдержка холода",
+  "effect.tgacmod.arcane_endurance": "Выдержка арканы",
+  "effect.tgacmod.holy_endurance": "Выдержка исцеления",
+  "effect.tgacmod.lightning_endurance": "Выдержка молнии",
+  "effect.tgacmod.soul_endurance": "Выдержка души",
+  "effect.tgacmod.physical_endurance": "Выдержка",
+
+  "effect.tgacmod.fire_vulnerability": "Уязвимость огня",
+  "effect.tgacmod.frost_vulnerability": "Уязвимость холода",
+  "effect.tgacmod.arcane_vulnerability": "Уязвимость арканы",
+  "effect.tgacmod.holy_vulnerability": "Уязвимость исцеления",
+  "effect.tgacmod.lightning_vulnerability": "Уязвимость молнии",
+  "effect.tgacmod.soul_vulnerability": "Уязвимость души",
+  "effect.tgacmod.physical_vulnerability": "Уязвимость",
+
+
+
+
+
+  "effect.tgacmod.improved_strength":"Улучшенная сила",
+  "effect.tgacmod.improved_weakness":"Улучшенная слабость",
+  "effect.tgacmod.fire_spell_power": "Сила умений огня",
+  "effect.tgacmod.fire_spell_weakness": "Слабость умений огня",
+  "effect.tgacmod.frost_spell_power": "Сила умений холода",
+  "effect.tgacmod.frost_spell_weakness": "Слабость умений холода",
+  "effect.tgacmod.arcane_spell_power": "Сила умений арканы",
+  "effect.tgacmod.arcane_spell_weakness": "Слабость умений арканы",
+  "effect.tgacmod.holy_spell_power": "Сила умений исцеления",
+  "effect.tgacmod.holy_spell_weakness": "Слабость умений исцеления",
+  "effect.tgacmod.lightning_spell_power": "Сила умений молнии",
+  "effect.tgacmod.lightning_spell_weakness": "Слабость умений молнии",
+  "effect.tgacmod.soul_spell_power": "Сила умений души",
+  "effect.tgacmod.soul_spell_weakness": "Слабость умений души",
+  "effect.tgacmod.impact_power": "Дальняя сила",
+  "effect.tgacmod.impact_weakness": "Дальняя слабость",
+
+  "effect.tgacmod.critical_damage_power": "Сила критических умений",
+  "effect.tgacmod.critical_chance_power": "Сила шанса критических умений",
+  "effect.tgacmod.haste_spell_power": "Сила ускорения умений",
+  "effect.tgacmod.haste_fire_speed": "Сила скорости натягивания",
+
+  "effect.tgacmod.stone_skin": "Каменная кожа",
+  "effect.tgacmod.paper_skin": "Бумажная кожа",
+
+
+
+  "item.minecraft.potion.effect.fire_endurance_potion": "Зелье выдержки огня",
+  "item.minecraft.splash_potion.effect.fire_endurance_potion": "Взрывное зелье выдержки огня",
+  "item.minecraft.lingering_potion.effect.fire_endurance_potion": "Туманное зелье выдержки огня",
+  "item.minecraft.tipped_arrow.effect.fire_endurance_potion": "Стрела выдержки огня",
+  "item.minecraft.potion.effect.frost_endurance_potion": "Зелье выдержки холода",
+  "item.minecraft.splash_potion.effect.frost_endurance_potion": "Взрывное зелье выдержки холода",
+  "item.minecraft.lingering_potion.effect.frost_endurance_potion": "Туманное зелье выдержки холода",
+  "item.minecraft.tipped_arrow.effect.frost_endurance_potion": "Стрела выдержки холода",
+  "item.minecraft.potion.effect.arcane_endurance_potion": "Зелье выдержки арканы",
+  "item.minecraft.splash_potion.effect.arcane_endurance_potion": "Взрывное зелье выдержки арканы",
+  "item.minecraft.lingering_potion.effect.arcane_endurance_potion": "Туманное зелье выдержки арканы",
+  "item.minecraft.tipped_arrow.effect.arcane_endurance_potion": "Стрела выдержки арканы",
+  "item.minecraft.potion.effect.holy_endurance_potion": "Зелье выдержки исцеления",
+  "item.minecraft.splash_potion.effect.holy_endurance_potion": "Взрывное зелье выдержки исцеления",
+  "item.minecraft.lingering_potion.effect.holy_endurance_potion": "Туманное зелье выдержки исцеления",
+  "item.minecraft.tipped_arrow.effect.holy_endurance_potion": "Стрела выдержки исцеления",
+  "item.minecraft.potion.effect.lightning_endurance_potion": "Зелье выдержки молнии",
+  "item.minecraft.splash_potion.effect.lightning_endurance_potion": "Взрывное зелье выдержки молнии",
+  "item.minecraft.lingering_potion.effect.lightning_endurance_potion": "Туманное зелье выдержки молнии",
+  "item.minecraft.tipped_arrow.effect.lightning_endurance_potion": "Стрела выдержки молнии",
+  "item.minecraft.potion.effect.soul_endurance_potion": "Зелье выдержки души",
+  "item.minecraft.splash_potion.effect.soul_endurance_potion": "Взрывное зелье выдержки души",
+  "item.minecraft.lingering_potion.effect.soul_endurance_potion": "Туманное зелье выдержки души",
+  "item.minecraft.tipped_arrow.effect.soul_endurance_potion": "Стрела выдержки души",
+  "item.minecraft.potion.effect.physical_endurance_potion": "Зелье выдержки",
+  "item.minecraft.splash_potion.effect.physical_endurance_potion": "Взрывное зелье выдержки",
+  "item.minecraft.lingering_potion.effect.physical_endurance_potion": "Туманное зелье выдержки",
+  "item.minecraft.tipped_arrow.effect.physical_endurance_potion": "Стрела выдержки",
+
+
+  "item.minecraft.potion.effect.fire_vulnerability_potion": "Зелье уязвимости огня",
+  "item.minecraft.splash_potion.effect.fire_vulnerability_potion": "Взрывное зелье уязвимости огня",
+  "item.minecraft.lingering_potion.effect.fire_vulnerability_potion": "Туманное зелье уязвимости огня",
+  "item.minecraft.tipped_arrow.effect.fire_vulnerability_potion": "Стрела уязвимости огня",
+ "item.minecraft.potion.effect.frost_vulnerability_potion": "Зелье уязвимости холода",
+  "item.minecraft.splash_potion.effect.frost_vulnerability_potion": "Взрывное зелье уязвимости холода",
+  "item.minecraft.lingering_potion.effect.frost_vulnerability_potion": "Туманное зелье уязвимости холода",
+  "item.minecraft.tipped_arrow.effect.frost_vulnerability_potion": "Стрела уязвимости холода",
+  "item.minecraft.potion.effect.arcane_vulnerability_potion": "Зелье уязвимости арканы",
+  "item.minecraft.splash_potion.effect.arcane_vulnerability_potion": "Взрывное зелье уязвимости арканы",
+  "item.minecraft.lingering_potion.effect.arcane_vulnerability_potion": "Туманное зелье уязвимости арканы",
+  "item.minecraft.tipped_arrow.effect.arcane_vulnerability_potion": "Стрела уязвимости арканы",
+  "item.minecraft.potion.effect.holy_vulnerability_potion": "Зелье уязвимости исцеления",
+  "item.minecraft.splash_potion.effect.holy_vulnerability_potion": "Взрывное зелье уязвимости исцеления",
+  "item.minecraft.lingering_potion.effect.holy_vulnerability_potion": "Туманное зелье уязвимости исцеления",
+  "item.minecraft.tipped_arrow.effect.holy_vulnerability_potion": "Стрела уязвимости исцеления",
+  "item.minecraft.potion.effect.lightning_vulnerability_potion": "Зелье уязвимости молнии",
+  "item.minecraft.splash_potion.effect.lightning_vulnerability_potion": "Взрывное зелье уязвимости молнии",
+  "item.minecraft.lingering_potion.effect.lightning_vulnerability_potion": "Туманное зелье уязвимости молнии",
+  "item.minecraft.tipped_arrow.effect.lightning_vulnerability_potion": "Стрела уязвимости молнии",
+  "item.minecraft.potion.effect.soul_vulnerability_potion": "Зелье уязвимости души",
+  "item.minecraft.splash_potion.effect.soul_vulnerability_potion": "Взрывное зелье уязвимости души",
+  "item.minecraft.lingering_potion.effect.soul_vulnerability_potion": "Туманное зелье уязвимости души",
+  "item.minecraft.tipped_arrow.effect.soul_vulnerability_potion": "Стрела уязвимости души",
+  "item.minecraft.potion.effect.physical_vulnerability_potion": "Зелье уязвимости",
+  "item.minecraft.splash_potion.effect.physical_vulnerability_potion": "Взрывное зелье уязвимости",
+  "item.minecraft.lingering_potion.effect.physical_vulnerability_potion": "Туманное зелье уязвимости",
+  "item.minecraft.tipped_arrow.effect.physical_vulnerability_potion": "Стрела уязвимости",
+
+
+
+
+
+
+  "item.minecraft.potion.effect.improved_strength_potion": "Зелье улучшенной силы",
+  "item.minecraft.splash_potion.effect.improved_strength_potion": "Взрывное зелье улучшенной силы",
+  "item.minecraft.lingering_potion.effect.improved_strength_potion": "Туманное зелье улучшенной силы",
+  "item.minecraft.tipped_arrow.effect.improved_strength_potion": "Стрела улучшенной силы",
+  "item.minecraft.potion.effect.improved_weakness_potion": "Зелье улучшенной слабости",
+  "item.minecraft.splash_potion.effect.improved_weakness_potion": "Взрывное зелье улучшенной слабости",
+  "item.minecraft.lingering_potion.effect.improved_weakness_potion": "Туманное зелье улучшенной слабости",
+  "item.minecraft.tipped_arrow.effect.improved_weakness_potion": "Стрела улучшенной слабости",
+
+  "item.minecraft.potion.effect.fire_spell_power_potion": "Зелье силы умений огня",
+  "item.minecraft.splash_potion.effect.fire_spell_power_potion": "Взрывное зелье силы умений огня",
+  "item.minecraft.lingering_potion.effect.fire_spell_power_potion": "Туманное зелье силы умений огня",
+  "item.minecraft.tipped_arrow.effect.fire_spell_power_potion": "Стрела силы умений огня",
+  "item.minecraft.potion.effect.fire_spell_weakness_potion": "Зелье слабости умений огня",
+  "item.minecraft.splash_potion.effect.fire_spell_weakness_potion": "Взрывное зелье слабости умений огня",
+  "item.minecraft.lingering_potion.effect.fire_spell_weakness_potion": "Туманное зелье слабости умений огня",
+  "item.minecraft.tipped_arrow.effect.fire_spell_weakness_potion": "Стрела слабости умений огня",
+
+  "item.minecraft.potion.effect.frost_spell_power_potion": "Зелье силы умений холода",
+  "item.minecraft.splash_potion.effect.frost_spell_power_potion": "Взрывное зелье силы умений холода",
+  "item.minecraft.lingering_potion.effect.frost_spell_power_potion": "Туманное зелье силы умений холода",
+  "item.minecraft.tipped_arrow.effect.frost_spell_power_potion": "Стрела силы умений холода",
+  "item.minecraft.potion.effect.frost_spell_weakness_potion": "Зелье слабости умений холода",
+  "item.minecraft.splash_potion.effect.frost_spell_weakness_potion": "Взрывное зелье слабости умений холода",
+  "item.minecraft.lingering_potion.effect.frost_spell_weakness_potion": "Туманное зелье слабости умений холода",
+  "item.minecraft.tipped_arrow.effect.frost_spell_weakness_potion": "Стрела слабости умений холода",
+
+  "item.minecraft.potion.effect.arcane_spell_power_potion": "Зелье силы умений арканы",
+  "item.minecraft.splash_potion.effect.arcane_spell_power_potion": "Взрывное зелье силы умений арканы",
+  "item.minecraft.lingering_potion.effect.arcane_spell_power_potion": "Туманное зелье силы умений арканы",
+  "item.minecraft.tipped_arrow.effect.arcane_spell_power_potion": "Стрела силы умений арканы",
+ "item.minecraft.potion.effect.arcane_spell_weakness_potion": "Зелье слабости умений арканы",
+  "item.minecraft.splash_potion.effect.arcane_spell_weakness_potion": "Взрывное зелье слабости умений арканы",
+  "item.minecraft.lingering_potion.effect.arcane_spell_weakness_potion": "Туманное зелье слабости умений арканы",
+  "item.minecraft.tipped_arrow.effect.arcane_spell_weakness_potion": "Стрела слабости умений арканы",
+
+  "item.minecraft.potion.effect.holy_spell_power_potion": "Зелье силы умений исцеления",
+  "item.minecraft.splash_potion.effect.holy_spell_power_potion": "Взрывное зелье силы умений исцеления",
+  "item.minecraft.lingering_potion.effect.holy_spell_power_potion": "Туманное зелье силы умений исцеления",
+  "item.minecraft.tipped_arrow.effect.holy_spell_power_potion": "Стрела силы умений исцеления",
+  "item.minecraft.potion.effect.holy_spell_weakness_potion": "Зелье слабости умений исцеления",
+  "item.minecraft.splash_potion.effect.holy_spell_weakness_potion": "Взрывное зелье слабости умений исцеления",
+  "item.minecraft.lingering_potion.effect.holy_spell_weakness_potion": "Туманное зелье слабости умений исцеления",
+  "item.minecraft.tipped_arrow.effect.holy_spell_weakness_potion": "Стрела слабости умений исцеления",
+
+  "item.minecraft.potion.effect.lightning_spell_power_potion": "Зелье силы умений молнии",
+  "item.minecraft.splash_potion.effect.lightning_spell_power_potion": "Взрывное зелье силы умений молнии",
+  "item.minecraft.lingering_potion.effect.lightning_spell_power_potion": "Туманное зелье силы умений молнии",
+  "item.minecraft.tipped_arrow.effect.lightning_spell_power_potion": "Стрела силы умений молнии",
+  "item.minecraft.potion.effect.lightning_spell_weakness_potion": "Зелье слабости умений молнии",
+  "item.minecraft.splash_potion.effect.lightning_spell_weakness_potion": "Взрывное зелье слабости умений молнии",
+  "item.minecraft.lingering_potion.effect.lightning_spell_weakness_potion": "Туманное зелье слабости умений молнии",
+  "item.minecraft.tipped_arrow.effect.lightning_spell_weakness_potion": "Стрела слабости умений молнии",
+
+  "item.minecraft.potion.effect.soul_spell_power_potion": "Зелье силы умений души",
+  "item.minecraft.splash_potion.effect.soul_spell_power_potion": "Взрывное зелье силы умений души",
+  "item.minecraft.lingering_potion.effect.soul_spell_power_potion": "Туманное зелье силы умений души",
+  "item.minecraft.tipped_arrow.effect.soul_spell_power_potion": "Стрела силы умений души",
+  "item.minecraft.potion.effect.soul_spell_weakness_potion": "Зелье слабости умений души",
+  "item.minecraft.splash_potion.effect.soul_spell_weakness_potion": "Взрывное зелье слабости умений души",
+  "item.minecraft.lingering_potion.effect.soul_spell_weakness_potion": "Туманное зелье слабости умений души",
+  "item.minecraft.tipped_arrow.effect.soul_spell_weakness_potion": "Стрела слабости умений души",
+
+  "item.minecraft.potion.effect.impact_power_potion": "Зелье дальней силы",
+  "item.minecraft.splash_potion.effect.impact_power_potion": "Взрывное зелье дальней силы",
+  "item.minecraft.lingering_potion.effect.impact_power_potion": "Туманное зелье дальней силы",
+  "item.minecraft.tipped_arrow.effect.impact_power_potion": "Стрела дальней силы",
+  "item.minecraft.potion.effect.impact_weakness_potion": "Зелье дальней слабости",
+  "item.minecraft.splash_potion.effect.impact_weakness_potion": "Взрывное зелье дальней слабости",
+  "item.minecraft.lingering_potion.effect.impact_weakness_potion": "Туманное зелье дальней слабости",
+  "item.minecraft.tipped_arrow.effect.impact_weakness_potion": "Стрела дальней слабости",
+
+
+
+
+  "item.minecraft.potion.effect.critical_damage_power_potion": "Зелье силы критических умений",
+  "item.minecraft.splash_potion.effect.critical_damage_power_potion": "Взрывное зелье силы критических умений",
+  "item.minecraft.lingering_potion.effect.critical_damage_power_potion": "Туманное зелье силы критических умений",
+  "item.minecraft.tipped_arrow.effect.critical_damage_power_potion": "Стрела силы критических умений",
+
+  "item.minecraft.potion.effect.critical_chance_power_potion": "Зелье силы шанса критических умений",
+  "item.minecraft.splash_potion.effect.critical_chance_power_potion": "Взрывное зелье силы шанса критических умений",
+  "item.minecraft.lingering_potion.effect.critical_chance_power_potion": "Туманное зелье силы шанса критических умений",
+  "item.minecraft.tipped_arrow.effect.critical_chance_power_potion": "Стрела силы шанса критических умений",
+
+  "item.minecraft.potion.effect.haste_spell_power_potion": "Зелье силы ускорения умений",
+  "item.minecraft.splash_potion.effect.haste_spell_power_potion": "Взрывное зелье силы ускорения умений",
+  "item.minecraft.lingering_potion.effect.haste_spell_power_potion": "Туманное зелье силы ускорения умений",
+  "item.minecraft.tipped_arrow.effect.haste_spell_power_potion": "Стрела силы ускорения умений",
+
+  "item.minecraft.potion.effect.haste_fire_speed_potion": "Зелье силы скорости натягивания",
+  "item.minecraft.splash_potion.effect.haste_fire_speed_potion": "Взрывное зелье силы скорости натягивания",
+  "item.minecraft.lingering_potion.effect.haste_fire_speed_potion": "Туманное зелье силы скорости натягивания",
+  "item.minecraft.tipped_arrow.effect.haste_fire_speed_potion": "Стрела силы скорости натягивания",
+
+
+
+  "item.minecraft.potion.effect.resistance_potion": "Зелье стойкости",
+  "item.minecraft.splash_potion.effect.resistance_potion": "Взрывное зелье стойкости",
+  "item.minecraft.lingering_potion.effect.resistance_potion": "Туманное зелье стойкости",
+  "item.minecraft.tipped_arrow.effect.resistance_potion": "Стрела стойкости",
+
+  "item.minecraft.potion.effect.stone_skin_potion": "Зелье каменной кожи",
+  "item.minecraft.splash_potion.effect.stone_skin_potion": "Взрывное зелье каменной кожи",
+  "item.minecraft.lingering_potion.effect.stone_skin_potion": "Туманное зелье каменной кожи",
+  "item.minecraft.tipped_arrow.effect.stone_skin_potion": "Стрела каменной кожи",
+  "item.minecraft.potion.effect.paper_skin_potion": "Зелье бумажной кожи",
+  "item.minecraft.splash_potion.effect.paper_skin_potion": "Взрывное зелье бумажной кожи",
+  "item.minecraft.lingering_potion.effect.paper_skin_potion": "Туманное зелье бумажной кожи",
+  "item.minecraft.tipped_arrow.effect.paper_skin_potion": "Стрела бумажной кожи",
+
+
+
+  "item.minecraft.potion.effect.dash_potion": "Зелье рывка",
+  "item.minecraft.splash_potion.effect.dash_potion": "Взрывное зелье рывка",
+  "item.minecraft.lingering_potion.effect.dash_potion": "Туманное зелье рывка",
+  "item.minecraft.tipped_arrow.effect.dash_potion": "Стрела рывка",
+  "item.minecraft.potion.effect.leap_potion": "Зелье прыгучести",
+  "item.minecraft.splash_potion.effect.leap_potion": "Взрывное зелье прыгучести",
+  "item.minecraft.lingering_potion.effect.leap_potion": "Туманное зелье прыгучести",
+  "item.minecraft.tipped_arrow.effect.leap_potion": "Стрела прыгучести",
+  "item.minecraft.potion.effect.endurance_potion": "Зелье выдержки",
+  "item.minecraft.splash_potion.effect.endurance_potion": "Взрывное зелье выдержки",
+  "item.minecraft.lingering_potion.effect.endurance_potion": "Туманное зелье выдержки",
+  "item.minecraft.tipped_arrow.effect.endurance_potion": "Стрела выдержки"
+
+
+}

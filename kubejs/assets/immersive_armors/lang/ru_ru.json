@@ -1,0 +1,85 @@
+{
+  "itemGroup.immersive_armors.immersive_armors_tab": "Иммерсивная броня",
+
+  "armorEffect.fireResistance": "%d%% Огнестойкости",
+  "armorEffect.explosionResistance": "%d%% Взрывоустойчивости",
+  "armorEffect.magicResistance": "%d%% Сопротивление магии",
+  "armorEffect.fireInflicting": "%d Постепенного урона от огня",
+  "armorEffect.bounceback": "%d Отбрасывания",
+  "armorEffect.spikes": "%d Урона от шипов",
+  "armorEffect.arrowBlock": "%d%% Сопротивление стрелам",
+  "armorEffect.wither": "Накладывает иссушение на атакующих",
+  "armorEffect.charged": "Заряжено",
+  "armorEffect.berserk": "Увеличивает Ваш урон при ранении до %d%%",
+  "armorEffect.weaponEfficiency": "+%d%% Урона %s",
+  "armorEffect.weaponEfficiency.axe": "топорами",
+  "armorEffect.steamTech.head": "Простейший радар показывающий расположение ближайших к Вам существ",
+  "armorEffect.steamTech.chest": "Вы больше никогда не потеряете счёт времени",
+  "armorEffect.steamTech.legs": "Благодаря паровым баллонам Вы сможете совершать двойные прыжки",
+  "armorEffect.steamTech.feet": "Использование струй пара позволит Вам избежать урона при падении",
+
+  "immersive_armors.dyeable": "Можно покрасить",
+  "immersive_armors.incomplete": "Экипировано %d / %d",
+
+  "item.immersive_armors.bone_helmet": "Костяной шлем",
+  "item.immersive_armors.bone_chestplate": "Костяной нагрудник",
+  "item.immersive_armors.bone_leggings": "Костяные поножи",
+  "item.immersive_armors.bone_boots": "Костяные ботинки",
+
+  "item.immersive_armors.wither_helmet": "Иссушённый шлем",
+  "item.immersive_armors.wither_chestplate": "Иссушённый нагрудник",
+  "item.immersive_armors.wither_leggings": "Иссушённые поножи",
+  "item.immersive_armors.wither_boots": "Иссушённые ботинки",
+
+  "item.immersive_armors.warrior_helmet": "Шлем воина",
+  "item.immersive_armors.warrior_chestplate": "Нагрудник воина",
+  "item.immersive_armors.warrior_leggings": "Поножи воина",
+  "item.immersive_armors.warrior_boots": "Ботинки воина",
+
+  "item.immersive_armors.heavy_helmet": "Суровый шлем",
+  "item.immersive_armors.heavy_chestplate": "Суровый нагрудник",
+  "item.immersive_armors.heavy_leggings": "Суровые поножи",
+  "item.immersive_armors.heavy_boots": "Суровые ботинки",
+
+  "item.immersive_armors.robe_helmet": "Пылающий шлем",
+  "item.immersive_armors.robe_chestplate": "Пылающая мантия",
+  "item.immersive_armors.robe_leggings": "Пылающие поножи",
+  "item.immersive_armors.robe_boots": "Пылающие ботинки",
+
+  "item.immersive_armors.slime_helmet": "Слизневый шлем",
+  "item.immersive_armors.slime_chestplate": "Слизневый нагрудник",
+  "item.immersive_armors.slime_leggings": "Слизневые поножи",
+  "item.immersive_armors.slime_boots": "Слизневые ботинки",
+
+  "item.immersive_armors.divine_helmet": "Дивный шлем",
+  "item.immersive_armors.divine_chestplate": "Дивный нагрудник",
+  "item.immersive_armors.divine_leggings": "Дивные поножи",
+  "item.immersive_armors.divine_boots": "Дивные ботинки",
+  "item.immersive_armors.divine.description": "Отражает один удар в минуту",
+
+  "item.immersive_armors.prismarine_helmet": "Призмариновый шлем",
+  "item.immersive_armors.prismarine_chestplate": "Призмариновый нагрудник",
+  "item.immersive_armors.prismarine_leggings": "Призмариновые поножи",
+  "item.immersive_armors.prismarine_boots": "Призмариновые ботинки",
+
+  "item.immersive_armors.wooden_helmet": "Деревянный шлем",
+  "item.immersive_armors.wooden_chestplate": "Деревянный нагрудник",
+  "item.immersive_armors.wooden_leggings": "Деревянные поножи",
+  "item.immersive_armors.wooden_boots": "Деревянные ботинки",
+
+  "item.immersive_armors.steampunk_helmet": "Стимпанковый шлем",
+  "item.immersive_armors.steampunk_chestplate": "Стимпанковый нагрудник",
+  "item.immersive_armors.steampunk_leggings": "Стимпанковые поножи",
+  "item.immersive_armors.steampunk_boots": "Стимпанковые ботинки",
+
+  "option.immersive_armors.general": "Главные настройки",
+  "option.immersive_armors.whitelist": "Белый лист предметов",
+  "option.immersive_armors.hudClockX": "X смещение HUD часов",
+  "option.immersive_armors.hudClockXOffhand": "X смещение HUD часов с левой рукой.",
+  "option.immersive_armors.hudClockY": "Y смещение HUD часов.",
+  "option.immersive_armors.hudCompassX": "X смещение HUD компаса.",
+  "option.immersive_armors.hudCompassXOffhand": "X смещение HUD компаса с левой рукой.",
+  "option.immersive_armors.hudCompassY": "Y смещение HUD компаса.",
+  "option.immersive_armors.lootChance": "Шанс найти иммерсивную броню как добычу.",
+  "option.immersive_armors.mobEntityUseImmersiveArmorChance": "Шанс того, что существо появится с иммерсивной бронёй."
+}

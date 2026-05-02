@@ -1,0 +1,15 @@
+{
+	id: "21F0FABD35F80FEB"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ item: "mythicupgrades:ruby_potion" }
+		{ item: "mythicupgrades:topaz_potion" }
+		{ item: "mythicupgrades:peridot_potion" }
+		{ item: "mythicupgrades:jade_potion" }
+		{ item: "mythicupgrades:aquamarine_potion" }
+		{ item: "mythicupgrades:sapphire_potion" }
+		{ item: "mythicupgrades:ametrine_potion" }
+	]
+	title: "&bНаграда мифического алхимика"
+}

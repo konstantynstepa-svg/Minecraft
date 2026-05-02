@@ -1,0 +1,15 @@
+{
+	id: "0CCC1975308372C1"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ count: 8, item: "minecraft:oak_log" }
+		{ count: 32, item: "minecraft:stick" }
+		{ count: 24, item: "minecraft:oak_planks" }
+		{ count: 8, item: "minecraft:cobblestone" }
+		{ count: 2, item: "minecraft:raw_iron", weight: 0.95f }
+		{ item: "minecraft:iron_ingot", weight: 0.95f }
+		{ count: 20, item: "minecraft:gold_nugget" }
+	]
+	title: "&6Маленькая награда"
+}

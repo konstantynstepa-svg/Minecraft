@@ -1,0 +1,12 @@
+{
+	id: "3E1965A5AAEA2251"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ count: 2, item: "epicknightsnmages:magical_ingot", weight: 0.5f }
+		{ count: 4, item: "epicknightsnmages:moonlight_gem" }
+		{ count: 4, item: "epicknightsnmages:scarlet_gem" }
+		{ item: "epicknightsnmages:citrin_gem", weight: 0.5f }
+	]
+	title: "&5Магическая награда"
+}

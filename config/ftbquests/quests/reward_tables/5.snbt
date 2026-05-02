@@ -1,0 +1,189 @@
+{
+	id: "2610D5A2DACAF624"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_arcane_endurance_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_frost_endurance_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_fire_endurance_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_holy_endurance_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_improved_strength_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_critical_chance_power_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:haste_spell_power_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "tgacmod:strong_critical_damage_power_potion"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:long_fire_resistance"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "goblintraders:powerful_strength"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "goblintraders:levitation"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:strong_leaping"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "goblintraders:powerful_speed"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:strong_healing"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:lingering_potion"
+				tag: {
+					Potion: "minecraft:strong_healing"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:strong_regeneration"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:long_night_vision"
+				}
+			}
+		}
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:long_invisibility"
+				}
+			}
+		}
+		{ count: 3, item: "mythicupgrades:jade_potion" }
+	]
+	title: "&5Обычная награда алхимика"
+}

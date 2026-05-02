@@ -1,0 +1,20 @@
+{
+    "name": "Волшебство без рун",
+    "icon": "minecraft:enchanted_book",
+    "read_by_default": true,
+    "category": "patchouli:magic",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Только $(#AAAAAA)$(italic)руны$() позволяют Вам $(#9A5CC6)$(bold)воплощать магию$()...$(br2)Но они $(#AAAAAA)занимают$() так много $(#FFAA00)места$()...$(br2)И $(#FFAA00)$(bold)$(strike)решение$() было найдено $(#AA00AA)давным-давно$()!$(br2)Это зачарование $(italic)$(#FF55FF)бесконечность умений$()."
+        },
+        {
+            "type": "spotlight",
+            "title": "Бесконечность умений",
+            "text": "$(#FFAA00)$(bold)Деревенские крестьяни$() часто распускали $(#E3D4D1)слухи$() о нём...$(br2)Его можно получить на $(#00AAAA)$(italic)$(bold)чародейском столе$() либо найти в $(#00AAAA)$(italic)$(bold)$(#971607)различных подземельях$()...",
+             "item": {
+    "item": "minecraft:enchanted_book"
+  }
+        }
+    ]
+}

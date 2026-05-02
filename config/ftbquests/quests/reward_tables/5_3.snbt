@@ -1,0 +1,21 @@
+{
+	id: "140AF59B5B470C6D"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ count: 6, item: "minecraft:enchanted_golden_apple", weight: 0.9f }
+		{ count: 16, item: "minecraft:golden_apple" }
+		{ count: 16, item: "minecraft:golden_carrot" }
+		{ count: 2, item: "minecraft:dragon_breath", weight: 0.3f }
+		{ count: 10, item: "endreborn:endorium_ingot", weight: 0.7f }
+		{ item: "bosses_of_mass_destruction:charged_ender_pearl", weight: 0.7f }
+		{ count: 4, item: "betterend:eternal_crystal" }
+		{ count: 12, item: "betterend:crystal_shards" }
+		{ count: 16, item: "betterend:glowing_bulb" }
+		{ count: 4, item: "betterend:aeternium_ingot", weight: 0.5f }
+		{ count: 8, item: "betterend:amber_gem" }
+		{ count: 16, item: "minecraft:chorus_fruit" }
+		{ item: "artifacts:chorus_totem", weight: 0.8f }
+	]
+	title: "&5Награда Энда"
+}

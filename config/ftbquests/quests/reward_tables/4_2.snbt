@@ -1,0 +1,11 @@
+{
+	id: "4FC8756C7BC2AAE8"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{ count: 4, item: "dungeonnowloading:spawner_frame" }
+		{ count: 8, item: "dungeonnowloading:spawner_frame", weight: 0.9f }
+		{ count: 16, item: "dungeonnowloading:spawner_frame", weight: 0.7f }
+	]
+	title: "&4Награда лабиринта"
+}

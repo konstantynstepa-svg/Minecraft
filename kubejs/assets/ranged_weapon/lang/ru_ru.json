@@ -1,0 +1,9 @@
+{
+  "attribute.name.ranged_weapon.damage" : "Дальнего урона",
+  "attribute.name.ranged_weapon.haste" : "Скорости натягивания",
+  "attribute.name.ranged_weapon.pull_time" : "Cкорости стрелы",
+  "item.modifiers.both_hands": "При удержании:",
+  "effect.ranged_weapon.damage": "Ударный огонь",
+  "effect.ranged_weapon.haste": "Стремительный огонь",
+  "item.ranged_weapon.pull_time": "Скорость стрелы: %1$s"
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Добро пожаловать",
+    "icon": "bosses_of_mass_destruction:soul_star",
+    "read_by_default": true,
+    "category": "patchouli:info",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Добро пожаловать, путник, авантюрист или кто Вы там...$(br2)Хотите узнать всё о мире и мирах? Тогда Вы точно попали по адресу!$(br2)$(bold)В этой книге Вы узнаете основную информацию о всём...$()"
+        },
+        {
+            "type": "empty",
+            "draw_filler": false
+        }
+    ]
+}

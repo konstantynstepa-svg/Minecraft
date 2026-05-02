@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Mythic_Upgrades",
+    "desc": "Mythic_Upgrades.",
+    "mods": "Mythic_Upgrades",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "net/trique/mythicupgrades/registry/RegisterMUItems"
+    },
+    "p": [
+      {
+        "k": "Mythic Upgrades: Combat & Tools",
+        "v": "Мифический: Бой и инструменты"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/trique/mythicupgrades/registry/RegisterMUItems"
+    },
+    "p": [
+      {
+        "k": "Mythic Upgrades: Misc",
+        "v": "Мифическое: Разное"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/trique/mythicupgrades/registry/RegisterMUItems"
+    },
+    "p": [
+      {
+        "k": "Mythic Upgrades: Blocks",
+        "v": "Мифические: Блоки"
+      }
+    ]
+  }
+]

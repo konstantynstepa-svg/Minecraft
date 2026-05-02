@@ -1,0 +1,10 @@
+{
+	id: "4AFC6719DEBE231A"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ count: 32, item: "minecraft:arrow" }
+		{ count: 64, item: "minecraft:arrow" }
+	]
+	title: "&6Награда стрел"
+}

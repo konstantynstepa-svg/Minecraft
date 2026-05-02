@@ -1,0 +1,18 @@
+{
+    "name": "Сейф-зона",
+    "icon": "scarecrowsterritory:primitive_scarecrow",
+    "read_by_default": true,
+    "category": "patchouli:more",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Иногда, когда $(#5555FF)$(bold)Вы$() отходите слишком далеко, Ваши $(#9A5CC6)фермы существ$() или даже $(#FFAA00)рассадники$() могут $(italic)$(#971607)перестать функционировать$().$(br2)Но на помощь приходит $(#47A036)$(bold)пугало$(), которое обеспечивает $(#00AAAA)$(italic)стабильность$() и $(#FF5555)$(bold)безопасность$()!"
+        },
+        {
+            "type": "crafting",
+            "title": "Не пугает",
+            "text": "При создании обязательно $(#FFAA00)$(bold)помните$(), что в дальнейшем $(#5555FF)$(bold)Вы$() сможете $(italic)$(#00AAAA)окрасить его$() в $(#FF55FF)любые цвета$() по Вашему $(#9A5CC6)желанию$() и $(italic)вкусу$()!",
+            "recipe": "scarecrowsterritory:primitive_scarecrow"
+        }
+    ]
+}

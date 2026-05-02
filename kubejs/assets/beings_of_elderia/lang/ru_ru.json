@@ -1,0 +1,23 @@
+{
+  "category.beings_of_elderia": "Эльдерийские существа",
+
+  "entity.beings_of_elderia.demon": "Дьявол",
+  "entity.beings_of_elderia.imp": "Чёрт",
+  "entity.beings_of_elderia.imp_guard": "Чёрт-стражник",
+
+  "item.beings_of_elderia.demon_spawn_egg": "Яйцо призыва дьявола",
+  "item.beings_of_elderia.imp_spawn_egg": "Яйцо призыва чёрта",
+  "item.beings_of_elderia.imp_guard_spawn_egg": "Яйцо призыва чёрта-стражника",
+
+  "config.screen.beings_of_elderia": "Конфигурация эльдерийских существ",
+  "config.beings_of_elderia.option.demonHealth": "Здоровье дьявола",
+  "config.beings_of_elderia.option.demonAttackDamage": "Сила атаки дьявола",
+  "config.beings_of_elderia.option.impHealth": "Здоровье чёрта",
+  "config.beings_of_elderia.option.impAttackDamage": "Сила атаки чёрта",
+  "config.beings_of_elderia.option.impGuardHealth": "Здоровье чёрта-стражника",
+  "config.beings_of_elderia.option.impGuardAttackDamage": "Сила атаки чёрта-стражника",
+  "config.beings_of_elderia.option.impGuardArmor": "Броня чёрта-стражника",
+  "config.beings_of_elderia.option.demonSpawnWeight": "Частота появления дьявола (0 отключает появление)",
+  "config.beings_of_elderia.option.impSpawnWeight": "Частота появление чёрта (0 отключает появление)",
+  "config.beings_of_elderia.option.impGuardSpawnWeight": "Частота появления чёрта-стражника (0 отключает появление)"
+}

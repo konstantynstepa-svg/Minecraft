@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Mobs_of_mythology",
+    "desc": "Mobs_of_mythology.",
+    "mods": "Mobs_of_mythology",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "net/pixeldreamstudios/mobs_of_mythology/entity/mobs/AutomatonEntity"
+    },
+    "p": [
+      {
+        "k": "I will protect you at all costs, ",
+        "v": "Я буду защищать тебя любой ценой, "
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/pixeldreamstudios/mobs_of_mythology/entity/mobs/AutomatonEntity"
+    },
+    "p": [
+      {
+        "k": "I will follow you.",
+        "v": "Я буду следовать за тобой."
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/pixeldreamstudios/mobs_of_mythology/entity/mobs/AutomatonEntity"
+    },
+    "p": [
+      {
+        "k": "I will wait for you.",
+        "v": "Я буду ждать тебя здесь."
+      }
+    ]
+  }
+]

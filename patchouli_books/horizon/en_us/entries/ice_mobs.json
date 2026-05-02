@@ -1,0 +1,30 @@
+{
+    "name": "Замёрзшие твари",
+    "icon": "loot_n_explore:frostball",
+    "read_by_default": true,
+    "category": "patchouli:mobs",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Однажды жили $(#2CBAA8)$(bold)великие архиличи$(), известные под именем $(#2CBAA8)$(italic)замёрзших$() монархов.$(br2)Давным-давно их $(underline)$(#B4684D)$(italic)запечатали$(), но их $(#5555FF)$(italic)$(bold)несметные легионы$() остались скитаться по $(#AAAAAA)подземельям$() вечной $(#5555FF)зимы$(), охраняя $(#DDD605)$(strike)ценности$()."
+        },
+        {
+            "type": "entity",
+            "entity": "loot_n_explore:glaze",
+            "scale": 0.7,
+            "name": "Ледолох",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(), $(#5555FF)ловок$() и использует $(#9A5CC6)силу холода$()."
+        },
+        {
+            "type": "entity",
+            "entity": "loot_n_explore:frost_haunt",
+            "scale": 0.6,
+            "name": "Преследователь",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(), $(#AA0000)силён$() и не $(underline)оставит Вас в покое$()."
+        },
+        {
+            "type": "empty",
+            "draw_filler": false
+        }
+    ]
+}

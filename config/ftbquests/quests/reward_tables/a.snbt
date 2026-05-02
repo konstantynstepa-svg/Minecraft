@@ -1,0 +1,23 @@
+{
+	id: "68240E7401716E96"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{ count: 5, item: "aquamirae:treasure_pouch" }
+		{
+			count: 10
+			item: {
+				Count: 1
+				id: "aquamirae:treasure_pouch"
+				tag: { }
+			}
+			weight: 0.9f
+		}
+		{ count: 20, item: "aquamirae:treasure_pouch", weight: 0.8f }
+		{ count: 30, item: "aquamirae:treasure_pouch", weight: 0.7f }
+		{ count: 35, item: "aquamirae:treasure_pouch", weight: 0.6f }
+		{ count: 40, item: "aquamirae:treasure_pouch", weight: 0.4f }
+		{ count: 77, item: "aquamirae:treasure_pouch", weight: 0.1f }
+	]
+	title: "&aНаграда пиратского везунчика"
+}

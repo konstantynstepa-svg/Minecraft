@@ -1,0 +1,102 @@
+{
+  "block.advancednetherite.netherite_iron_block": "Железный незеритовый блок",
+  "block.advancednetherite.netherite_gold_block": "Золотой незеритовый блок",
+  "block.advancednetherite.netherite_emerald_block": "Изумрудный незеритовый блок",
+  "block.advancednetherite.netherite_diamond_block": "Алмазный незеритовый блок",
+
+  "item.advancednetherite.netherite_iron_ingot": "Железный незеритовый слиток",
+  "item.advancednetherite.netherite_gold_ingot": "Золотой незеритовый слиток",
+  "item.advancednetherite.netherite_emerald_ingot": "Изумрудный незеритовый слиток",
+  "item.advancednetherite.netherite_diamond_ingot": "Алмазный незеритовый слиток",
+
+  "item.advancednetherite.netherite_iron_helmet": "Железный незеритовый шлем",
+  "item.advancednetherite.netherite_gold_helmet": "Золотой незеритовый шлем",
+  "item.advancednetherite.netherite_emerald_helmet": "Изумрудный незеритовый шлем",
+  "item.advancednetherite.netherite_diamond_helmet": "Алмазный незеритовый шлем",
+
+  "item.advancednetherite.netherite_iron_chestplate": "Железный незеритовый нагрудник",
+  "item.advancednetherite.netherite_gold_chestplate": "Золотой незеритовый нагрудник",
+  "item.advancednetherite.netherite_emerald_chestplate": "Изумрудный незеритовый нагрудник",
+  "item.advancednetherite.netherite_diamond_chestplate": "Алмазный незеритовый нагрудник",
+
+  "item.advancednetherite.netherite_iron_leggings": "Железные незеритовые поножи",
+  "item.advancednetherite.netherite_gold_leggings": "Золотые незеритовые поножи",
+  "item.advancednetherite.netherite_emerald_leggings": "Изумрудные незеритовые поножи",
+  "item.advancednetherite.netherite_diamond_leggings": "Алмазные незеритовые поножи",
+
+  "item.advancednetherite.netherite_iron_boots": "Железные незеритовые ботинки",
+  "item.advancednetherite.netherite_gold_boots": "Золотые незеритовые ботинки",
+  "item.advancednetherite.netherite_emerald_boots": "Изумрудные незеритовые ботинки",
+  "item.advancednetherite.netherite_diamond_boots": "Алмазные незеритовые ботинки",
+
+  "item.advancednetherite.netherite_iron_axe": "Железный незеритовый топор",
+  "item.advancednetherite.netherite_gold_axe": "Золотой незеритовый топор",
+  "item.advancednetherite.netherite_emerald_axe": "Изумрудный незеритовый топор",
+  "item.advancednetherite.netherite_diamond_axe": "Алмазный незеритовый топор",
+
+  "item.advancednetherite.netherite_iron_hoe": "Железная незеритовая мотыга",
+  "item.advancednetherite.netherite_gold_hoe": "Золотая незеритовая мотыга",
+  "item.advancednetherite.netherite_emerald_hoe": "Изумрудная незеритовая мотыга",
+  "item.advancednetherite.netherite_diamond_hoe": "Алмазная незеритовая мотыга",
+
+  "item.advancednetherite.netherite_iron_pickaxe": "Железная незеритовая кирка",
+  "item.advancednetherite.netherite_gold_pickaxe": "Золотая незеритовая кирка",
+  "item.advancednetherite.netherite_emerald_pickaxe": "Изумрудная незеритовая кирка",
+  "item.advancednetherite.netherite_diamond_pickaxe": "Алмазная незеритовая кирка",
+
+  "item.advancednetherite.netherite_iron_shovel": "Железная незеритовая лопата",
+  "item.advancednetherite.netherite_gold_shovel": "Золотая незеритовая лопата",
+  "item.advancednetherite.netherite_emerald_shovel": "Изумрудная незеритовая лопата",
+  "item.advancednetherite.netherite_diamond_shovel": "Алмазная незеритовая лопата",
+
+  "item.advancednetherite.netherite_iron_sword": "Железный незеритовый меч",
+  "item.advancednetherite.netherite_gold_sword": "Золотой незеритовый меч",
+  "item.advancednetherite.netherite_emerald_sword": "Изумрудный незеритовый меч",
+  "item.advancednetherite.netherite_diamond_sword": "Алмазный незеритовый меч",
+
+  "itemGroup.advancednetherite.tab": "Продвинутый незерит",
+
+  "tooltip.advancednetherite.armor.enderman_passive": "Умиротворяет эндерменов",
+  "tooltip.advancednetherite.armor.piglin_passive": "Умиротворяет пиглинов",
+  "tooltip.advancednetherite.armor.phantom_passive": "Умиротворяет фантомов",
+
+  "tooltip.advancednetherite.hoe.additional_crop_drops": "Даёт шанс получить дополнительный урожай при сборе",
+
+  "tooltip.advancednetherite.pickaxe.additional_diamond_drop": "Даёт шанс получить дополнительные алмазы при добыче алмазной руды",
+  "tooltip.advancednetherite.pickaxe.additional_emerald_drop": "Даёт шанс получить дополнительные изумруды при добыче изумрудной руды",
+  "tooltip.advancednetherite.pickaxe.additional_gold_drop": "Даёт шанс получить дополнительное рудное золото при добыче золотой руды",
+  "tooltip.advancednetherite.pickaxe.additional_iron_drop": "Даёт шанс получить дополнительное рудное железо при добыче железной руды",
+
+  "tooltip.advancednetherite.sword.additional_enderman_mob_drop": "Даёт шанс получить дополнительные очи Эндера при убийстве эндерменов",
+  "tooltip.advancednetherite.sword.additional_piglin_mob_drop": "Даёт шанс получить дополнительные золотые слитки при убийстве пиглинов",
+  "tooltip.advancednetherite.sword.additional_zombified_piglin_mob_drop": "Даёт шанс получить дополнительные золотые кусочки при убийстве зомбифицированных пиглинов",
+  "tooltip.advancednetherite.sword.additional_phantom_mob_drop": "Даёт шанс получить дополнительные мембраны фантомов при убийстве фантомов",
+
+  "tooltip.advancednetherite.misc.press_shift_key": "Нажмите %s, чтобы увидеть свойства",
+  "tooltip.advancednetherite.misc.shift": "[SHIFT]",
+
+  "advancements.advancednetherite.husbandry.netherite_diamond_hoe.title": "Что?",
+  "advancements.advancednetherite.husbandry.netherite_diamond_hoe.description": "Создайте алмазную незеритовую мотыгу и сходите к психологу",
+  "advancements.advancednetherite.nether.netherite_iron_armor.title": "Больше никаких фантомов",
+  "advancements.advancednetherite.nether.netherite_iron_armor.description": "Защитите себя железной незеритовой бронёй",
+  "advancements.advancednetherite.nether.netherite_gold_armor.title": "Ультра отвлекающий костюм для пиглинов",
+  "advancements.advancednetherite.nether.netherite_gold_armor.description": "Защитите себя золотой незеритовой бронёй",
+  "advancements.advancednetherite.nether.netherite_emerald_armor.title": "Эндермен?",
+  "advancements.advancednetherite.nether.netherite_emerald_armor.description": "Защитите себя изумрудной незеритовой бронёй",
+  "advancements.advancednetherite.nether.netherite_diamond_armor.title": "Осыпь меня алмазным незеритом",
+  "advancements.advancednetherite.nether.netherite_diamond_armor.description": "Защитите себя алмазной незеритовой бронёй",
+  "advancements.advancednetherite.nether.obtain_netherite_iron_ingot.title": "Улучшение!",
+  "advancements.advancednetherite.nether.obtain_netherite_iron_ingot.description": "Получите железный незеритовый слиток",
+  "advancements.advancednetherite.nether.obtain_netherite_diamond_block.title": "Дорогущий блок",
+  "advancements.advancednetherite.nether.obtain_netherite_diamond_block.description": "Получите алмазный незеритовый блок",
+
+  "config.advancednetherite.client.show_tooltips": "Если да, отображает всплывающие подсказки, добавленные продвинутым незеритом, с преимуществом на стороне клиента.",
+  "config.advancednetherite.client.matching_durability_bars": "Если да, отображает (цветную) полосу прочности под предметом, когда он повреждён.",
+  "config.advancednetherite.client.enable_search_bar": "Если да, включает панель поиска в творческом режиме.",
+  "config.advancednetherite.client.force_disable_dab_support": "Если да, принудительно отключает поддержку модификации Detail Armor Bar. Требуется перезагрузка игры.",
+
+  "config.advancednetherite.screen.description.top": "Установите модификацию %s, чтобы редактировать конфигурацию, добавленную %s в игру.",
+  "config.advancednetherite.screen.description.bottom": "Можете посмотреть страницу вики для получения дополнительной информации.",
+  "config.advancednetherite.screen.button.install_configured": "Установите %s",
+  "config.advancednetherite.screen.button.instructions": "Информация"
+}

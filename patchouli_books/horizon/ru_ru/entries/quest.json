@@ -1,0 +1,21 @@
+{
+    "name": "Задания",
+    "icon": "minecraft:grass_block",
+    "read_by_default": true,
+    "category": "patchouli:info",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Задания позволяют Вам $(#AA00AA)$(bold)прикоснуться$() к истории $(#00AA00)мира$()... Получать ценные $(#DDD605)$(underline)награды$() и узнавать $(#9A5CC6)$(underline)многое новое$(). Они открываются $(#EB7114)$(bold)постепенно$(), одно за другим."
+        },
+        {
+            "type": "image",
+            "text": "Пример заданий $(#00AAAA)$(bold)изображён$() на $(#00AA00)$(bold)фото$().",
+            "border": true,
+            "title": "Открытие",
+            "images": [
+                "patchouli:textures/gui/quest.png"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "name": "Болотные штучки",
+    "icon": "wetlands:sulfur_nugget",
+    "read_by_default": true,
+    "category": "patchouli:materials",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Болотные материалы не $(#AA0000)$(italic)подходят$() для $(#FFAA00)$(underline)снаряжения$(), однако они находят $(#AA00AA)иное применение$().$(br2)Например, кусочки серы, $(#AAAAAA)$(italic)добытые$() из торфа, $(#DDD605)$(bold)$(italic)$(underline)прекрасно подойдут$() для $(#FFAA00)$(bold)создания$() пороха, а сапропель $(#55FF55)поможет$() в $(#FFAA00)$(bold)создании$() потонувших кирпичей."
+        },
+        {
+            "type": "crafting",
+            "title": "Полезные примеры",
+            "recipe": "wetlands:gunpowder_from_sulfur",
+            "recipe2": "wetlands:sunken_bricks"
+        },
+        {
+            "type": "spotlight",
+            "title": "Болотное железо",
+            "text": "Болотное железо добывается из $(#FFAA00)$(italic)блока$(), который встречается в $(#00AA00)болотных низинах$() озёр и рек.$(br2)Для его $(#FF5555)$(bold)$(underline)добычи$() потребуется минимум $(#AAAAAA)$(bold)каменная лопата$().",
+             "item": {
+    "item": "wetlands:bog_iron_ore"
+  }
+        },
+        {
+            "type": "spotlight",
+            "title": "Сапропель",
+            "text": "Сапропель добывается из $(#B4684D)$(italic)блока$(), который встречается в $(#00AA00)болотных низинах$() озёр и рек.$(br2)Для его $(#FF5555)$(bold)$(underline)добычи$() потребуется минимум $(#FFAA00)$(bold)деревянная лопата$().",
+             "item": {
+    "item": "wetlands:sapropel_block"
+  }
+        },
+        {
+            "type": "spotlight",
+            "title": "Кусочки серы",
+            "text": "Кусочки серы добываются из $(#DEB12D)$(italic)блока$(), который встречается в $(#00AA00)болотных низинах$() озёр и рек.$(br2)Для их $(#FF5555)$(bold)$(underline)добычи$() потребуется минимум $(#FFAA00)$(bold)деревянная лопата$().",
+             "item": {
+    "item": "wetlands:peat"
+  }
+        },
+        {
+            "type": "empty",
+            "draw_filler": false
+        }
+    ]
+}

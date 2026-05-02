@@ -1,0 +1,17 @@
+{
+	id: "3DF5E5F14B7C11B7"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{ count: 6, item: "vinery:grapevine_stem" }
+		{ count: 32, item: "vinery:red_grape_seeds" }
+		{ count: 32, item: "vinery:white_grape_seeds" }
+		{ count: 32, item: "vinery:savanna_grape_seeds_red" }
+		{ count: 32, item: "vinery:savanna_grape_seeds_white" }
+		{ count: 32, item: "vinery:taiga_grape_seeds_red" }
+		{ count: 32, item: "vinery:taiga_grape_seeds_white" }
+		{ count: 32, item: "vinery:jungle_grape_seeds_red" }
+		{ count: 32, item: "vinery:jungle_grape_seeds_white" }
+	]
+	title: "&aМаленькая награда винодела"
+}

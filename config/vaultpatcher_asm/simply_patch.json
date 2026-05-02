@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Simply_Skills",
+    "desc": "Simply_Skills.",
+    "mods": "Simply_Skills",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "net/sweenus/simplyskills/client/SimplySkillsClient"
+    },
+    "p": [
+      {
+        "k": "Ability can be used again in ",
+        "v": "Навык может быть использован снова через "
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/sweenus/simplyskills/client/SimplySkillsClient"
+    },
+    "p": [
+      {
+        "k": "s",
+        "v": " секунд"
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "item.epicknightsnmages.scarlet_gem": "Алый осколок",
+  "item.epicknightsnmages.moonlight_gem": "Лунный осколок",
+  "item.epicknightsnmages.citrin_gem": "Ситрин",
+  "item.epicknightsnmages.magical_ingot": "Магический слиток",
+
+  "item.epicknightsnmages.noble_sword": "Благородный меч",
+  "item.epicknightsnmages.elite_wand": "Жезл элитного волшебника",
+  "item.epicknightsnmages.dark_sword": "Пламенный болтун",
+  "item.epicknightsnmages.elite_spell_book": "Книга заклинателя",
+
+  "item.epicknightsnmages.elite_mage_helmet": "Колпак элитного волшебника",
+  "item.epicknightsnmages.elite_mage_chestplate": "Мантия элитного волшебника",
+  "item.epicknightsnmages.elite_mage_leggings": "Шаровары элитного волшебника",
+  "item.epicknightsnmages.elite_mage_boots": "Ботинки элитного волшебника",
+  "item.epicknightsnmages.armored_mage_helmet": "Шлем элитного воина волшебника",
+  "item.epicknightsnmages.armored_mage_chestplate": "Нагрудник элитного воина волшебника",
+  "item.epicknightsnmages.armored_mage_leggings": "Поножи элитного воина волшебника",
+  "item.epicknightsnmages.armored_mage_boots": "Ботинки элитного воина волшебника",
+  "item.epicknightsnmages.blue_knight_helmet": "Шлем благородного рыцаря",
+  "item.epicknightsnmages.blue_knight_chestplate": "Нагрудник благородного рыцаря",
+  "item.epicknightsnmages.blue_knight_leggings": "Поножи благородного рыцаря",
+  "item.epicknightsnmages.blue_knight_boots": "Ботинки благородного рыцаря",
+  "item.epicknightsnmages.dark_knight_helmet": "Шлем тёмного рыцаря",
+  "item.epicknightsnmages.dark_knight_chestplate": "Нагрудник тёмного рыцаря",
+  "item.epicknightsnmages.dark_knight_leggings": "Поножи тёмного рыцаря",
+  "item.epicknightsnmages.dark_knight_boots": "Ботинки тёмного рыцаря",
+
+  "block.epicknightsnmages.scarlet_ore": "Алая руда",
+  "block.epicknightsnmages.deepslate_scarlet_ore": "Аланосный глубинный сланец",
+  "block.epicknightsnmages.moonlight_ore": "Лунная руда",
+  "block.epicknightsnmages.deepslate_moonlight_ore": "Лунноносный глубинный сланец",
+  "block.epicknightsnmages.scarlet_block": "Алый блок",
+  "block.epicknightsnmages.citrin_ore": "Ситриновая руда",
+  "block.epicknightsnmages.deepslate_citrin_ore": "Ситриносный глубинный сланец",
+  "block.epicknightsnmages.citrin_block": "Ситриновый блок",
+  "block.epicknightsnmages.moonlight_block": "Лунный блок",
+
+  "itemGroup.knm_group": "Эпические рыцари и волшебники"
+}

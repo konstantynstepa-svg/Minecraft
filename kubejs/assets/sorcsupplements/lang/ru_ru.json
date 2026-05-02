@@ -1,0 +1,21 @@
+{
+  "itemGroup.sorcsupplements.general": "Колдовское дополнение",
+  "item.sorcsupplements.bishop_head": "Капюшон апостола",
+  "item.sorcsupplements.bishop_chest": "Мантия апостола",
+  "item.sorcsupplements.bishop_legs": "Поножи апостола",
+  "item.sorcsupplements.bishop_feet": "Ботинки апостола",
+  "item.sorcsupplements.archmage_fire_head": "Капюшон великого огня",
+  "item.sorcsupplements.archmage_fire_chest": "Мантия великого огня",
+  "item.sorcsupplements.archmage_fire_legs": "Поножи великого огня",
+  "item.sorcsupplements.archmage_fire_feet": "Ботинки великого огня",
+  "item.sorcsupplements.archmage_frost_head": "Капюшон великого холода",
+  "item.sorcsupplements.archmage_frost_chest": "Мантия великого холода",
+  "item.sorcsupplements.archmage_frost_legs": "Поножи великого холода",
+  "item.sorcsupplements.archmage_frost_feet": "Ботинки великого холода",
+  "item.sorcsupplements.archmage_arcane_head": "Капюшон великой арканы",
+  "item.sorcsupplements.archmage_arcane_chest": "Мантия великой арканы",
+  "item.sorcsupplements.archmage_arcane_legs": "Поножи великой арканы",
+  "item.sorcsupplements.archmage_arcane_feet": "Ботинки великой арканы",
+  "spell.sorcsupplements.dragonprojectile.name": "Драконий Рагнарёк",
+  "spell.sorcsupplements.dragonprojectile.description": "Вы призываете массивную проекцию дракона, которая при попадании наносит {damage} урона умений огня по области."
+}

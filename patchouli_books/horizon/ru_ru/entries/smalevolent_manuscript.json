@@ -1,0 +1,18 @@
+{
+    "name": "Сброс навыков",
+    "icon": "simplyskills:malevolent_manuscript",
+    "read_by_default": true,
+    "category": "patchouli:more",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Вам доводилось задумываться о $(#5555FF)пересмотре своей специализации$(), о $(underline)$(#FFAA00)новом пути$()?$(br2)Здесь спрятаны $(bold)$(#AA0000)запретные знания$() $(strike)$(#9A5CC6)злобного манускрипта$(), которые могут $(#55FF55)пролить свет$() и $(strike)$(#21497B)сбросить Ваш прогресс$()..."
+        },
+        {
+            "type": "crafting",
+            "title": "Создание манискрипта",
+            "text": "$(bold)$(#971607)Манускрипт$() $(italic)сбросит основные пути$() и $(strike)$(#9A5CC6)поглотит классовые$()...",
+            "recipe": "simplyskills:malevolent_manuscript"
+        }
+    ]
+}

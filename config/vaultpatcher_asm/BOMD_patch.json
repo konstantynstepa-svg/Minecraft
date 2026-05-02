@@ -1,0 +1,43 @@
+[
+  {
+    "name": "BOMD",
+    "desc": "BOMD.",
+    "mods": "BOMD",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "net/barribob/boss/mob/mobs/lich/MinionAction"
+    },
+    "p": [
+      {
+        "k": "{Health:14,Size:2,Attributes:[{Name:\"generic.max_health\",Base:14f}]}",
+        "v": "{Health:15,Size:2,Attributes:[{Name:\"generic.max_health\",Base:15f}]}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/barribob/boss/mob/mobs/lich/MinionAction"
+    },
+    "p": [
+      {
+        "k": "parse(\"{Health:14,Size:2\u2026ax_health\\\",Base:14f}]}\")",
+        "v": "parse(\"{Health:15,Size:2\u2026ax_health\\\",Base:15f}]}\")"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/barribob/boss/mob/mobs/lich/MinionAction"
+    },
+    "p": [
+      {
+        "k": "minecraft:phantom",
+        "v": "mobs_of_mythology:kobold_warrior"
+      }
+    ]
+  }
+]

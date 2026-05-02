@@ -1,0 +1,22 @@
+{
+  "spell.spellslabextra.arrow_rain.name": "Дождь из стрел",
+  "spell.spellslabextra.arrow_rain.description": "Вы выпускаете залп стрел, обрушивая их по площади.",
+
+  "spell.spellslabextra.force_push.name": "Силовой толчок",
+  "spell.spellslabextra.force_push.description": "Вы отталкиваете цель, заставляя её на мгновение левитировать.",
+
+  "spell.spellslabextra.holy_rain.name": "Священный дождь",
+  "spell.spellslabextra.holy_rain.description": "Вы призываете дождь из святой энергии, исцеляя союзников вокруг и нанося урон врагам.",
+
+  "spell.spellslabextra.ice_barrage.name": "Ледяная ярость",
+  "spell.spellslabextra.ice_barrage.description": "Вы выстреливаете шквалом из 8 сосулек, каждая из которых наносит {damage} урона умений холода. У данного умения малая дальность. ",
+
+  "spell.spellslabextra.scorching_ground.name": "Опаляющая земля",
+  "spell.spellslabextra.scorching_ground.description": "Вы охватываете область вокруг себя огнём, нанося врагам {damage} урона умений огня и поджигая их. Умение действует в течение {cloud_duration} секунд.",
+
+  "spell.spellslabextra.fire_missiles.name": "Огненные ракетки",
+  "spell.spellslabextra.fire_missiles.description": "Вы выстреливаете во врагов шквалом самонаводящихся ракет, наносящих {damage} урона умений огня.",
+
+  "spell.spellslabextra.stone_fist.name": "Каменный кулак",
+  "spell.spellslabextra.stone_fist.description": "Вы выстреливаете мощным каменным кулаком, нанося {damage_1} урона + {damage_2} урона умений исцеления и замедляя врагов поблизости."
+}

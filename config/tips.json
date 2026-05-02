@@ -1,0 +1,13 @@
+{
+  "defaultCycleTime": 4500,
+  "ignoredNamespaces": [],
+  "ignoredTips": [],
+  "hideUnlocalizedTips": false,
+  "tipRenderWidthPercent": 0.35,
+  "defaultTitle": {
+    "bold": true,
+    "underlined": false,
+    "color": "dark_purple",
+    "translate": "tipsmod.title.default"
+  }
+}

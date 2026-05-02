@@ -1,0 +1,21 @@
+{
+    "name": "Инвентарь",
+    "icon": "minecraft:book",
+    "read_by_default": true,
+    "category": "patchouli:info",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(bold)$(#FFAA00)Инвентарь$() служит $(bold)$(italic)$(#AA00AA)хранилищем$() $(italic)$(strike)$(#FFAA00)вещей$().$(br2)Он предоставляет возможность $(italic)$(bold)переносить$() тяжёлые $(italic)$(#AAAAAA)грузы$() и множества $(strike)$(italic)$(#FFAA00)предметов$().$(br2)Благодаря магии клавиши $(italics)P$() или двойному $(italics)ЛКМ$(), Вы можете сортировать его."
+        },
+        {
+            "type": "image",
+            "text": "Внутри $(bold)$(#FFAA00)инвентаря$() есть возможность надевать $(#00AAAA)безделушки$().",
+            "border": true,
+            "title": "Безделушки",
+            "images": [
+                "patchouli:textures/gui/trinkets.png"
+            ]
+        }
+    ]
+}

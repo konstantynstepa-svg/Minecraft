@@ -1,0 +1,44 @@
+{
+    "name": "Ритуал вечности",
+    "icon": "betterend:eternal_pedestal",
+    "read_by_default": true,
+    "category": "betterend:rituals",
+    "pages": [
+        {
+            "type": "text",
+            "text": "\"Не такой простой способ вернуться в мир.\"$(br2)Путешествуя по миру Энда, Вы можете наткнуться на древние руины."
+        },
+        {
+            "type": "image",
+            "text": "Вокруг них находится рама $(bold)рунического флаволита$() и шесть пьедесталов.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/eternal_ritual/portal_structure.png"
+            ]
+        },
+        {
+            "type": "text",
+            "text": "Это остатки величественных порталов, которые когда-то соединяли мир Энда с Верхним миром.$(br2)Чтобы активировать портал, необходимо восстановить раму (если она сломана)."
+        },
+        {
+            "type": "image",
+            "text": "Поместите 6 $(bold)кристаллов вечности$() на пьедесталы.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/eternal_ritual/portal_frame_full.png"
+            ]
+        },
+        {
+            "type": "image",
+            "text": "После того, как Вы поместите последний кристалл, портал будет активирован.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/eternal_ritual/ritual_finished.png"
+            ]
+        },
+        {
+            "type": "text",
+            "text": "$(bold)Рунический флаволит$() (для восстановления рамы) и $(bold)кристаллы вечности$() можно получить с помощью $(l:rituals/infusion_ritual)ритуала наполнения$(/l)."
+        }
+    ]
+}

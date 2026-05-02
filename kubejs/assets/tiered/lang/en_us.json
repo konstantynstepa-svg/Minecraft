@@ -1,0 +1,456 @@
+{
+  "generic.dig_speed": "Dig Speed",
+  "generic.crit_chance": "Crit Chance",
+  "generic.durable": "Durability",
+  "generic.range_attack_damage": "Range Attack Damage",
+
+  "tiered:common_armor_1.label": "(Level I)",
+  "tiered:common_armor_2.label": "(Level I)",
+  "tiered:common_armor_3.label": "(Level I)",
+  "tiered:common_armor_4.label": "(Level I)",
+  
+  "tiered:common_tool_1.label": "(Level I)",
+  "tiered:common_tool_2.label": "(Level I)",
+  "tiered:common_tool_3.label": "(Level I)",
+  "tiered:common_tool_4.label": "(Level I)",
+  
+  "tiered:common_melee_1.label": "(Level I)",
+  "tiered:common_melee_2.label": "(Level I)",
+  "tiered:common_melee_3.label": "(Level I)",
+  "tiered:common_melee_4.label": "(Level I)",
+  
+  "tiered:common_ranged_1.label": "(Level I)",
+  "tiered:common_ranged_2.label": "(Level I)",
+  "tiered:common_ranged_3.label": "(Level I)",
+  "tiered:common_ranged_4.label": "(Level I)",
+  
+  "tiered:common_fishing_1.label": "(Level I)",
+  "tiered:common_fishing_2.label": "(Level I)",
+  
+  "tiered:common_shield_1.label": "(Level I)",
+  "tiered:common_shield_2.label": "(Level I)",
+  "tiered:common_shield_3.label": "(Level I)",
+  "tiered:common_shield_4.label": "(Level I)",
+  
+  "tiered:common_elytra_1.label": "(Level I)",
+  "tiered:common_elytra_2.label": "(Level I)",
+  
+  "tiered:common_archer_1.label": "(Level I)",
+  "tiered:common_archer_2.label": "(Level I)",
+  
+  "tiered:common_armor_5.label": "(Level I)",
+  "tiered:common_armor_6.label": "(Level I)",
+  
+  "tiered:common_papmelee_1.label": "(Level I)",
+  "tiered:common_papmelee_2.label": "(Level I)",
+  "tiered:common_papmelee_3.label": "(Level I)",
+  
+  "tiered:common_papsw_1.label": "(Level I)",
+  "tiered:common_papsw_2.label": "(Level I)",
+  "tiered:common_papsw_3.label": "(Level I)",
+  
+  "tiered:common_staves_1.label": "(Level I)",
+  "tiered:common_staves_2.label": "(Level I)",
+  "tiered:common_staves_3.label": "(Level I)",
+  
+  "tiered:common_wand_1.label": "(Level I)",
+  "tiered:common_wand_2.label": "(Level I)",
+  "tiered:common_wand_3.label": "(Level I)",
+  
+  "tiered:uncommon_armor_1.label": "(Level II)",
+  "tiered:uncommon_armor_2.label": "(Level II)",
+  "tiered:uncommon_armor_3.label": "(Level II)",
+  "tiered:uncommon_armor_4.label": "(Level II)",
+  
+  "tiered:uncommon_tool_1.label": "(Level II)",
+  "tiered:uncommon_tool_2.label": "(Level II)",
+  "tiered:uncommon_tool_3.label": "(Level II)",
+  "tiered:uncommon_tool_4.label": "(Level II)",
+  
+  "tiered:uncommon_melee_1.label": "(Level II)",
+  "tiered:uncommon_melee_2.label": "(Level II)",
+  "tiered:uncommon_melee_3.label": "(Level II)",
+  "tiered:uncommon_melee_4.label": "(Level II)",
+  
+  "tiered:uncommon_ranged_1.label": "(Level II)",
+  "tiered:uncommon_ranged_2.label": "(Level II)",
+  "tiered:uncommon_ranged_3.label": "(Level II)",
+  "tiered:uncommon_ranged_4.label": "(Level II)",
+  
+  "tiered:uncommon_fishing_1.label": "(Level II)",
+  "tiered:uncommon_fishing_2.label": "(Level II)",
+  
+  "tiered:uncommon_shield_1.label": "(Level II)",
+  "tiered:uncommon_shield_2.label": "(Level II)",
+  "tiered:uncommon_shield_3.label": "(Level II)",
+  "tiered:uncommon_shield_4.label": "(Level II)",
+  
+  "tiered:uncommon_elytra_1.label": "(Level II)",
+  "tiered:uncommon_elytra_2.label": "(Level II)",
+  
+  "tiered:uncommon_archer_1.label": "(Level II)",
+  "tiered:uncommon_archer_2.label": "(Level II)",
+  
+  "tiered:uncommon_armor_5.label": "(Level II)",
+  "tiered:uncommon_armor_6.label": "(Level II)",
+  
+  "tiered:uncommon_papmelee_1.label": "(Level II)",
+  "tiered:uncommon_papmelee_2.label": "(Level II)",
+  "tiered:uncommon_papmelee_3.label": "(Level II)",
+  
+  "tiered:uncommon_papsw_1.label": "(Level II)",
+  "tiered:uncommon_papsw_2.label": "(Level II)",
+  "tiered:uncommon_papsw_3.label": "(Level II)",
+  
+  "tiered:uncommon_staves_1.label": "(Level II)",
+  "tiered:uncommon_staves_2.label": "(Level II)",
+  "tiered:uncommon_staves_3.label": "(Level II)",
+  
+  "tiered:uncommon_wand_1.label": "(Level II)",
+  "tiered:uncommon_wand_2.label": "(Level II)",
+  "tiered:uncommon_wand_3.label": "(Level II)",
+  
+  "tiered:rare_armor_1.label": "(Level III)",
+  "tiered:rare_armor_2.label": "(Level III)",
+  "tiered:rare_armor_3.label": "(Level III)",
+  "tiered:rare_armor_4.label": "(Level III)",
+  
+  "tiered:rare_tool_1.label": "(Level III)",
+  "tiered:rare_tool_2.label": "(Level III)",
+  "tiered:rare_tool_3.label": "(Level III)",
+  "tiered:rare_tool_4.label": "(Level III)",
+  
+  "tiered:rare_melee_1.label": "(Level III)",
+  "tiered:rare_melee_2.label": "(Level III)",
+  "tiered:rare_melee_3.label": "(Level III)",
+  "tiered:rare_melee_4.label": "(Level III)",
+  
+  "tiered:rare_ranged_1.label": "(Level III)",
+  "tiered:rare_ranged_2.label": "(Level III)",
+  "tiered:rare_ranged_3.label": "(Level III)",
+  "tiered:rare_ranged_4.label": "(Level III)",
+  
+  "tiered:rare_fishing_1.label": "(Level III)",
+  "tiered:rare_fishing_2.label": "(Level III)",
+  
+  "tiered:rare_shield_1.label": "(Level III)",
+  "tiered:rare_shield_2.label": "(Level III)",
+  "tiered:rare_shield_3.label": "(Level III)",
+  "tiered:rare_shield_4.label": "(Level III)",
+  
+  "tiered:rare_elytra_1.label": "(Level III)",
+  "tiered:rare_elytra_2.label": "(Level III)",
+  
+  "tiered:rare_archer_1.label": "(Level III)",
+  "tiered:rare_archer_2.label": "(Level III)",
+  
+  "tiered:rare_armor_5.label": "(Level III)",
+  "tiered:rare_armor_6.label": "(Level III)",
+  
+  "tiered:rare_papmelee_1.label": "(Level III)",
+  "tiered:rare_papmelee_2.label": "(Level III)",
+  
+  "tiered:rare_papsw_1.label": "(Level III)",
+  "tiered:rare_papsw_2.label": "(Level III)",
+  
+  "tiered:rare_staves_1.label": "(Level III)",
+  "tiered:rare_staves_2.label": "(Level III)",
+  "tiered:rare_staves_3.label": "(Level III)",
+  
+  "tiered:rare_wand_1.label": "(Level III)",
+  "tiered:rare_wand_2.label": "(Level III)",
+  "tiered:rare_wand_3.label": "(Level III)",
+  
+  "tiered:rare_miner_armor.label": "(Level III)",
+  
+  "tiered:rare_melee_5.label": "(Level III)",
+  "tiered:rare_melee_6.label": "(Level III)",
+  "tiered:rare_melee_7.label": "(Level III)",
+  "tiered:rare_melee_8.label": "(Level III)",
+  "tiered:rare_melee_9.label": "(Level III)",
+  "tiered:rare_melee_10.label": "(Level III)",
+
+  "tiered:epic_armor_1.label": "(Level IV)",
+  "tiered:epic_armor_2.label": "(Level IV)",
+  "tiered:epic_armor_3.label": "(Level IV)",
+  "tiered:epic_armor_4.label": "(Level IV)",
+  
+  "tiered:epic_tool_1.label": "(Level IV)",
+  "tiered:epic_tool_2.label": "(Level IV)",
+  "tiered:epic_tool_3.label": "(Level IV)",
+  "tiered:epic_tool_4.label": "(Level IV)",
+  
+  "tiered:epic_melee_1.label": "(Level IV)",
+  "tiered:epic_melee_2.label": "(Level IV)",
+  "tiered:epic_melee_3.label": "(Level IV)",
+  "tiered:epic_melee_4.label": "(Level IV)",
+  
+  "tiered:epic_ranged_1.label": "(Level IV)",
+  "tiered:epic_ranged_2.label": "(Level IV)",
+  "tiered:epic_ranged_3.label": "(Level IV)",
+  "tiered:epic_ranged_4.label": "(Level IV)",
+  
+  "tiered:epic_fishing_1.label": "(Level IV)",
+  "tiered:epic_fishing_2.label": "(Level IV)",
+  
+  "tiered:epic_shield_1.label": "(Level IV)",
+  "tiered:epic_shield_2.label": "(Level IV)",
+  "tiered:epic_shield_3.label": "(Level IV)",
+  "tiered:epic_shield_4.label": "(Level IV)",
+  
+  "tiered:epic_elytra_1.label": "(Level IV)",
+  "tiered:epic_elytra_2.label": "(Level IV)",
+  
+  "tiered:epic_archer_1.label": "(Level IV)",
+  "tiered:epic_archer_2.label": "(Level IV)",
+  
+  "tiered:epic_armor_5.label": "(Level IV)",
+  "tiered:epic_armor_6.label": "(Level IV)",
+  
+  "tiered:epic_papmelee_1.label": "(Level IV)",
+  "tiered:epic_papmelee_2.label": "(Level IV)",
+  
+  "tiered:epic_papsw_1.label": "(Level IV)",
+  "tiered:epic_papsw_2.label": "(Level IV)",
+  
+  "tiered:epic_staves_1.label": "(Level IV)",
+  "tiered:epic_staves_2.label": "(Level IV)",
+  
+  "tiered:epic_wand_1.label": "(Level IV)",
+  "tiered:epic_wand_2.label": "(Level IV)",
+  
+  "tiered:epic_melee_5.label": "(Level IV)",
+  "tiered:epic_melee_6.label": "(Level IV)",
+  "tiered:epic_melee_7.label": "(Level IV)",
+  "tiered:epic_melee_8.label": "(Level IV)",
+  "tiered:epic_melee_9.label": "(Level IV)",
+  "tiered:epic_melee_10.label": "(Level IV)",
+  
+  "tiered:epic_arcanum.label": "(Level IV)",
+  "tiered:epic_artic.label": "(Level IV)",
+  "tiered:epic_lightning.label": "(Level IV)",
+  "tiered:epic_soul.label": "(Level IV)",
+  "tiered:epic_scorching.label": "(Level IV)",
+  "tiered:epic_forcefield.label": "(Level IV)",
+  
+  "tiered:epic_pap_1.label": "(Level IV)",
+
+  "tiered:epic_armor_soul.label": "(Level IV)",
+  "tiered:epic_armor_lightning.label": "(Level IV)",
+
+  "tiered:epic_armor_artic.label": "(Level IV)",
+  "tiered:epic_armor_arcanum.label": "(Level IV)",
+  "tiered:epic_armor_scorching.label": "(Level IV)",
+ 
+  "tiered:legendary_armor_1.label": "(Level V)",
+  "tiered:legendary_armor_2.label": "(Level V)",
+  "tiered:legendary_armor_3.label": "(Level V)",
+  "tiered:legendary_armor_4.label": "(Level V)",
+  
+  "tiered:legendary_tool_1.label": "(Level V)",
+  "tiered:legendary_tool_2.label": "(Level V)",
+  "tiered:legendary_tool_3.label": "(Level V)",
+  "tiered:legendary_tool_4.label": "(Level V)",
+  
+  "tiered:legendary_melee_1.label": "(Level V)",
+  "tiered:legendary_melee_2.label": "(Level V)",
+  "tiered:legendary_melee_3.label": "(Level V)",
+  "tiered:legendary_melee_4.label": "(Level V)",
+  
+  "tiered:legendary_ranged_1.label": "(Level V)",
+  "tiered:legendary_ranged_2.label": "(Level V)",
+  "tiered:legendary_ranged_3.label": "(Level V)",
+  "tiered:legendary_ranged_4.label": "(Level V)",
+  
+  "tiered:legendary_fishing_1.label": "(Level V)",
+  "tiered:legendary_fishing_2.label": "(Level V)",
+  
+  "tiered:legendary_shield_1.label": "(Level V)",
+  "tiered:legendary_shield_2.label": "(Level V)",
+  "tiered:legendary_shield_3.label": "(Level V)",
+  "tiered:legendary_shield_4.label": "(Level V)",
+  
+  "tiered:legendary_elytra_1.label": "(Level V)",
+  "tiered:legendary_elytra_2.label": "(Level V)",
+  
+  "tiered:legendary_archer_1.label": "(Level V)",
+  "tiered:legendary_archer_2.label": "(Level V)",
+  
+  "tiered:legendary_armor_5.label": "(Level V)",
+  "tiered:legendary_armor_6.label": "(Level V)",
+  
+  "tiered:legendary_papmelee_1.label": "(Level V)",
+  "tiered:legendary_papmelee_2.label": "(Level V)",
+  
+  "tiered:legendary_papsw_1.label": "(Level V)",
+  "tiered:legendary_papsw_2.label": "(Level V)",
+  
+  "tiered:legendary_staves_1.label": "(Level V)",
+  "tiered:legendary_staves_2.label": "(Level V)",
+  
+  "tiered:legendary_wand_1.label": "(Level V)",
+  "tiered:legendary_wand_2.label": "(Level V)",
+  
+  "tiered:legendary_melee_5.label": "(Level V)",
+  "tiered:legendary_melee_6.label": "(Level V)",
+  "tiered:legendary_melee_7.label": "(Level V)",
+  "tiered:legendary_melee_8.label": "(Level V)",
+  "tiered:legendary_melee_9.label": "(Level V)",
+  "tiered:legendary_melee_10.label": "(Level V)",
+  
+  "tiered:legendary_pap_1.label": "(Level V)",
+  
+  "tiered:legendary_ironclad.label": "(Level V)",
+  "tiered:legendary_incandescent.label": "(Level V)",
+  "tiered:legendary_lightning.label": "(Level V)",
+  "tiered:legendary_soul.label": "(Level V)",
+  "tiered:legendary_mystic.label": "(Level V)",
+  "tiered:legendary_polar.label": "(Level V)",
+ 
+  "tiered:legendary_armor_soul.label": "(Level V)",
+  "tiered:legendary_armor_lightning.label": "(Level V)",
+
+  "tiered:legendary_armor_artic.label": "(Level V)",
+  "tiered:legendary_armor_arcanum.label": "(Level V)",
+  "tiered:legendary_armor_scorching.label": "(Level V)",
+  
+  "tiered:unique_armor_1.label": "(Level VI)",
+  "tiered:unique_armor_2.label": "(Level VI)",
+  "tiered:unique_armor_3.label": "(Level VI)",
+  "tiered:unique_armor_4.label": "(Level VI)",
+  
+  "tiered:unique_tool_1.label": "(Level VI)",
+  "tiered:unique_tool_2.label": "(Level VI)",
+  "tiered:unique_tool_3.label": "(Level VI)",
+  "tiered:unique_tool_4.label": "(Level VI)",
+  
+  "tiered:unique_melee_1.label": "(Level VI)",
+  "tiered:unique_melee_2.label": "(Level VI)",
+  "tiered:unique_melee_3.label": "(Level VI)",
+  "tiered:unique_melee_4.label": "(Level VI)",
+  
+  "tiered:unique_ranged_1.label": "(Level VI)",
+  "tiered:unique_ranged_2.label": "(Level VI)",
+  "tiered:unique_ranged_3.label": "(Level VI)",
+  "tiered:unique_ranged_4.label": "(Level VI)",
+  
+  "tiered:unique_fishing_1.label": "(Level VI)",
+  "tiered:unique_fishing_2.label": "(Level VI)",
+  
+  "tiered:unique_shield_1.label": "(Level VI)",
+  "tiered:unique_shield_2.label": "(Level VI)",
+  "tiered:unique_shield_3.label": "(Level VI)",
+  "tiered:unique_shield_4.label": "(Level VI)",
+  
+  "tiered:unique_elytra_1.label": "(Level VI)",
+  "tiered:unique_elytra_2.label": "(Level VI)",
+  
+  "tiered:unique_archer_1.label": "(Level VI)",
+  "tiered:unique_archer_2.label": "(Level VI)",
+  
+  "tiered:unique_armor_5.label": "(Level VI)",
+  "tiered:unique_armor_6.label": "(Level VI)",
+  
+  "tiered:unique_papmelee_1.label": "(Level VI)",
+  "tiered:unique_papmelee_2.label": "(Level VI)",
+  
+  "tiered:unique_papsw_1.label": "(Level VI)",
+  "tiered:unique_papsw_2.label": "(Level VI)",
+  
+  "tiered:unique_staves_1.label": "(Level VI)",
+  "tiered:unique_staves_2.label": "(Level VI)",
+  "tiered:unique_staves_3.label": "(Level VI)",
+  "tiered:unique_staves_4.label": "(Level VI)",
+  "tiered:unique_staves_5.label": "(Level VI)",
+  "tiered:unique_staves_6.label": "(Level VI)",
+  "tiered:unique_staves_7.label": "(Level VI)",
+  
+  "tiered:unique_melee_5.label": "(Level VI)",
+  "tiered:unique_melee_6.label": "(Level VI)",
+  "tiered:unique_melee_7.label": "(Level VI)",
+  "tiered:unique_melee_8.label": "(Level VI)",
+  "tiered:unique_melee_9.label": "(Level VI)",
+  "tiered:unique_melee_10.label": "(Level VI)",
+  
+  "tiered:unique_pap_1.label": "(Level VI)",
+  
+  "tiered:unique_anti-gravity_1.label": "(Level VI)",
+  "tiered:unique_swift_1.label": "(Level VI)",
+  "tiered:unique_shadowguard_1.label": "(Level VI)",
+  "tiered:unique_all_rounder.label": "(Level VI)",
+  "tiered:unique_magical.label": "(Level VI)",
+  "tiered:unique_sniper.label": "(Level VI)",
+  
+  "tiered:unique_spellbound.label": "(Level VI)",
+  "tiered:unique_titan.label": "(Level VI)",
+  "tiered:unique_absolute_zero.label": "(Level VI)",
+  "tiered:unique_eldritch.label": "(Level VI)",
+  "tiered:unique_phoenix.label": "(Level VI)",
+  "tiered:unique_lightning.label": "(Level VI)",
+  "tiered:unique_soul.label": "(Level VI)",
+  
+  "tiered:guardian_1.label": "(Level VI)",
+
+  "tiered:unique_armor_soul.label": "(Level VI)",
+  "tiered:unique_armor_lightning.label": "(Level VI)",
+
+  "tiered:unique_armor_artic.label": "(Level VI)",
+  "tiered:unique_armor_arcanum.label": "(Level VI)",
+  "tiered:unique_armor_scorching.label": "(Level VI)",
+
+  "tiered:unique_water.label": "(Level VI)",
+  "tiered:unique_armor_water.label": "(Level VI)",
+  
+  "tiered:common.label": "(Level I)",
+  "tiered:uncommon.label": "(Level II)",
+  "tiered:rare.label": "(Level III)",
+  "tiered:epic.label": "(Level IV)",
+  "tiered:legendary.label": "(Level V)",
+  "tiered:unique.label": "(Level VI)",
+
+  "text.autoconfig.tiered.title": "Tiered Config",
+  "text.autoconfig.tiered.category.default": "Tiered Settings",
+  "text.autoconfig.tiered.category.client_settings": "Client Settings",
+  "text.autoconfig.tiered.option.lootContainerModifier": "Loot Container Modifier",
+  "text.autoconfig.tiered.option.entityItemModifier": "Entity Item Modifier",
+  "text.autoconfig.tiered.option.craftingModifier": "Crafting Modifier",
+  "text.autoconfig.tiered.option.merchantModifier": "Merchant Modifier",
+  "text.autoconfig.tiered.option.reforgeModifier": "Reforge Modifier",
+  "text.autoconfig.tiered.option.levelzReforgeModifier": "LevelZ Reforge Modifier",
+  "text.autoconfig.tiered.option.luckReforgeModifier": "Luck Reforge Modifier",
+  "text.autoconfig.tiered.option.uniqueReforge": "Level VI Reforge",
+  "text.autoconfig.tiered.option.showReforgingTab": "Show Reforging Tab",
+  "text.autoconfig.tiered.option.xIconPosition": "Icon X Position",
+  "text.autoconfig.tiered.option.yIconPosition": "Icon Y Position",
+  "text.autoconfig.tiered.option.tieredTooltip": "Tiered Tooltip",
+  "text.autoconfig.tiered.option.centerName": "Center Name",
+
+  "container.reforge": "Reforge Gear",
+  "screen.tiered.reforging_screen": "Reforge Gear",
+  "screen.tiered.reforge_ingredient": "Requires Ingredient",
+  "screen.tiered.reforge_damaged": "Requires Full Durability",
+
+  "text.tiered.smithing_info_1_1": "Each skill point increases luck",
+  "text.tiered.smithing_info_1_2": "of reforging by %d%%",
+
+  "tiered.attribute.modifier.plus.0": "%s %s %s",
+  "tiered.attribute.modifier.plus.1": "%s %s %s",
+  "tiered.attribute.modifier.plus.2": "%s %s %s",
+
+  "tiered.attribute.modifier.equals.0": "%s %s %s",
+  "tiered.attribute.modifier.equals.1": "%s %s %s",
+  "tiered.attribute.modifier.equals.2": "%s %s %s",
+
+  "tiered.attribute.modifier.take.0": "%s %s %s",
+  "tiered.attribute.modifier.take.1": "%s %s %s",
+  "tiered.attribute.modifier.take.2": "%s %s %s",
+
+  "item.modifiers.hand": "When in Hand:",
+
+  "commands.tiered.failed": "Nothing changed. Targets main hand is empty",
+  "commands.tiered.untier_failed": "Nothing changed. %s from %s has no tier",
+  "commands.tiered.untier": "Untiered %s from %s",
+  "commands.tiered.tiering_failed": "Nothing changed. %s from %s has no given tier",
+  "commands.tiered.tier": "Tiered %s from %s"
+
+}

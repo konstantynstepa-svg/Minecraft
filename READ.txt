@@ -1,0 +1,110 @@
+ДИСКОРД https://discord.gg/We3F53K3aF
+ЮТУБ https://youtube.com/@schoolstudio23?si=crz9jU36AZdvTju2
+БУСТИ https://boosty.to/shkolorpg/donate 
+СБОРКА НА FABRIC!!!
+РЕКОМЕНДУЕТСЯ ИГРАТЬ С ИНТЕРФЕЙСОМ 3-1 И НА РУССКОМ ЯЗЫКЕ!
+НЕ ИГРАЙТЕ НА 4 ИНТЕРФЕЙСЕ — ГУИ ВЫХОДЯТ ЗА РАМКИ ЭКРАНА!
+(VanillAA ЛИШЬ УБИРАЕТ ЧАСТИЧНО РЯБЬ)
+
+Вступление:
+
+Здравствуйте! Если Вы читаете этот текст, значит, Вы знакомитесь с официальной информацией о сборке HORIZON.
+
+Общее:
+
+Сборка включает в себя элементы RPG, магии и приключений. Вы также можете стать фермером, виноделом или найти другое занятие для души. Вас ждут увлекательные задания, уникальные возможности и мир, полный тайн.
+
+Я постарался всё качественно настроить, работал с конфигами, Kubejs и т.д. Однако, даже я не всесильный и не всегда могу быть абсолютно внимательным. Вы можете столкнуться с различными багами или недочётами. Если Вы заметите что-то необычное или столкнётесь с проблемой, пожалуйста, сообщите об этом на наш Discord-сервер.
+
+Графическая часть:
+
+Ещё да, сборка действительно довольно требовательна к ресурсам. Она включает встроенные наборы ресурсов и настроенные шейдеры, которые призваны улучшить визуальный Ваш опыт. Однако, даже они не всегда совместимы со всеми модификациями. Например, Fresh Animations может конфликтовать с модификациями, использующими ванильные анимации.
+
+Если у Вас слабый компьютер, попробуйте следующие шаги для улучшения производительности:
+
+Отключите частицы дыма в деревнях или другие — это может значительно снизить нагрузку.
+
+Поставьте оптимальную графику — используйте мои настройки из файлов в сборке или вручную уменьшите графические параметры, такие как дальность прорисовки и т.д.
+
+Отключите наборы ресурсов — особенно те, которые добавляют высококачественные текстуры или сложные анимации.
+
+Чаще всего производительность страдает из-за большого количества существ, их анимаций и интенсивных эффектов частиц.
+
+Перевод:
+
+В настоящее время нами переведены следующие модификации:
+1. Archers (RPG Series)
+2. Wizards (RPG Series)
+3. Rogues & Warriors (RPG Series)
+4. Jewelry (RPG Series)
+5. Paladins & Priests (RPG Series)
+6. Combat Roll
+7. Spell Engine
+8. Runes
+9. Spell Power Attributes
+10. Spells Lab : Extras (RPG Series add-on)
+11. Ranged Weapon API
+12. Sorcerous Supplements
+13. Archers Expansion (More RPG Classes)
+14. Armor of the Ages
+15. More RPG Library
+16. Immersive Armors
+17. Extra RPG Attributes 
+18. Spellblades and Such
+19. Epic Knights'n'Mages
+20. Mobs of Mythology
+21. Guard Villagers
+22. Bosses of Mass Destruction
+23. Beneath the Wetlands
+24. Simply Skills
+25. Test Dummy
+26. TieredZ
+27. Pufferfish's Attributes
+28. Pufferfish's Skills
+29. Obscure API
+30. Aquamirae
+31. Aquamirae - Boss Music Tweaks
+32. Additional Jewelry
+33. Loot & Explore (More RPG Content)
+34. [Let's Do] Vinery
+35. [Let's Do] NetherVinery
+36. Better Advancements
+37. Inventory Sorting
+38. Reach Entity Attributes
+39. [Let's Do Addon] EMI Compat
+40. LNE Rogues Add-On
+41. LNE Paladins Add-On
+42. LNE Archers Add-On
+43. LNE Wizards Add-On
+44. Feur - Extension Desert (Изменён перевод через NBT с английского на русский)
+45. Craft Of The Wild
+46. Better Archeology
+47. True Ending: Ender Dragon Overhaul (Через изменения датапака с английского на русский)
+48. Mythic Upgrades
+49. Mutant Monsters
+50. Patchouli
+51. Invocations
+52. Beings of Elderia
+53. Tips
+54. Illager Invasion
+55. Ender Zoology
+56. The Great Alchemical Compendium [More Magic Series]
+57. Advanced Netherite
+58. Goblin Traders 
+59. Scarecrows' Territory
+60. Dungeon Now Loading
+61. BetterNether
+62. BetterEnd
+63. Rotten Creatures
+
+Другое:
+
+Будет ли серверная версия сборки или лаунчер? 
+
+Скорее всего, нет, и на данный момент это не планируется. Я также не рекомендую устанавливать эту сборку на сервер, так как некоторые модификаци могут вызывать нестабильность и приводить к крашам.
+
+Где официально устанавливается сборка?
+
+Наш Discord-сервер — здесь Вы найдёте самую актуальную информацию, а также сможете задать вопросы и получить поддержку от сообщества и скачать сборку в новостном канале.
+
+На таком сайте как — CurseForge.

@@ -1,0 +1,34 @@
+{
+	id: "3BFF085346C2DE53"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{ item: "minecraft:totem_of_undying" }
+		{ item: "friendsandfoes:totem_of_freezing", weight: 0.8f }
+		{ item: "friendsandfoes:totem_of_illusion", weight: 0.8f }
+		{ item: "artifacts:chorus_totem", weight: 0.8f }
+		{ item: "betterarcheology:growth_totem", weight: 0.9f }
+		{ item: "betterarcheology:radiance_totem", weight: 0.9f }
+		{
+			item: {
+				Count: 1
+				id: "betterarcheology:soul_totem"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 0.9f
+		}
+		{
+			item: {
+				Count: 1
+				id: "betterarcheology:torrent_totem"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 0.9f
+		}
+	]
+	title: "&eНаграда тотемов"
+}

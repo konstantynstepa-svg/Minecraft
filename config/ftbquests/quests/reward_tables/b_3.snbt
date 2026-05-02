@@ -1,0 +1,18 @@
+{
+	id: "4888A6BE5AECE49D"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{ count: 4, item: "aquamirae:pirate_pouch" }
+		{ item: "aquamirae:treasure_pouch", weight: 0.9f }
+		{ count: 3, item: "aquamirae:spinefish" }
+		{ count: 6, item: "aquamirae:anglers_fang", weight: 0.8f }
+		{ count: 4, item: "aquamirae:esca" }
+		{ count: 4, item: "aquamirae:abyssal_amethyst", weight: 0.7f }
+		{ count: 8, item: "aquamirae:sharp_bones" }
+		{ item: "aquamirae:frozen_key", weight: 0.4f }
+		{ item: "aquamirae:oxygelium", weight: 0.9f }
+		{ item: "aquamirae:wisteria_niveis", weight: 0.9f }
+	]
+	title: "&bПиратская награда"
+}

@@ -1,0 +1,22 @@
+{
+	id: "73A8FF7FA942B9C9"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{ count: 12, item: "vinery:grapevine_stem" }
+		{ item: "vinery:vinery_standard", weight: 0.5f }
+		{ count: 64, item: "minecraft:bone_meal" }
+		{ count: 64, item: "nethervinery:crimson_grape_seeds", weight: 0.8f }
+		{ count: 64, item: "nethervinery:warped_grape_seeds", weight: 0.8f }
+		{ count: 64, item: "vinery:red_grape_seeds" }
+		{ count: 64, item: "vinery:white_grape_seeds" }
+		{ count: 64, item: "vinery:savanna_grape_seeds_red" }
+		{ count: 64, item: "vinery:savanna_grape_seeds_white" }
+		{ count: 64, item: "vinery:taiga_grape_seeds_red" }
+		{ count: 64, item: "vinery:taiga_grape_seeds_white" }
+		{ count: 64, item: "vinery:jungle_grape_seeds_red" }
+		{ count: 64, item: "vinery:jungle_grape_seeds_white" }
+		{ count: 32, item: "vinery:apple_mash" }
+	]
+	title: "&eОбычная награда винодела"
+}

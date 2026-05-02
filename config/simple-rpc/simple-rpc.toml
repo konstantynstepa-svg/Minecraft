@@ -1,0 +1,284 @@
+
+#General Config Section. See https://srpc.fdd-docs.com/introduction/
+[general]
+	#The Application ID of the Discord App to use
+	applicationID = "1343337968928161893"
+	#Enable/Disable the mod
+	enabled = true
+	#Enable/Disable debugging mode. WARNING: MAY CAUSE LOG SPAM!
+	debugging = false
+	#Display the Icon and Pack Name in place of LargeImage from compatible launchers. DOES NOT WORK WITH CUSTOM APPS! ONLY THE DEFAULT ONE!
+	launcherIntegration = false
+	#Allow using local image files, as RPC icons
+	rpcImageServer = false
+	#The URL of the RPC image server that will be used for local images. Restart required when changed
+	rpcImageServerUrl = "https://rpcavatar.firstdark.dev"
+	#Internal Version Number. NO TOUCHY!
+	version = 26
+
+#The Game Loading event
+[init]
+    #Enable/Disable the Game Loading Event
+    enabled = true
+
+    #List of RPCs that will be displayed at random
+    [[init.presence]]
+        #The Activity type to use for this RPC
+        type = "PLAYING"
+        #The first line of text under the app name
+        description = "NORIZON загружается"
+        #The second line of text under the app name
+        state = "Игра запускается..."
+        #The Asset ID or URLs of images to randomly use for the large image
+        largeImageKey = ["mclogonew"]
+        #The text to show when someone hovers over the largeImage
+        largeImageText = "HORIZON — Запуск"
+        #The Asset ID or URLs of images to randomly use for the small image
+        smallImageKey = ["mclogo"]
+        #The text to show when someone hovers over the smallImage
+        smallImageText = "{{game.mods}} модов в HORIZON"
+        #List of buttons (max 2) to show on the RPC
+        buttons = []
+
+#The Main Menu event
+[main_menu]
+    enabled = true
+
+    [[main_menu.presence]]
+        type = "PLAYING"
+        description = "Наблюдает прекрасные пейзажи"
+        state = "Что-то ищет в меню"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — В меню"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+#The Server List event
+[server_list]
+    enabled = true
+
+    [[server_list.presence]]
+        type = "PLAYING"
+        description = "Просматривает ближайшие сервера"
+        state = "Ищет друзей"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Список серверов"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+#The Realms Screen event
+[realms_list]
+    enabled = true
+
+    [[realms_list.presence]]
+        type = "PLAYING"
+        description = "Просматривает Realms"
+        state = "Ищет друзей"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Список Realms"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+#The Join Game Event
+[join_game]
+    enabled = true
+
+    [[join_game.presence]]
+        type = "PLAYING"
+        description = "Присоединяется к игре"
+        state = "Подключение к игре"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Подключение к миру"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+
+#The Single Player Event
+[single_player]
+    enabled = true
+
+    [[single_player.presence]]
+        type = "PLAYING"
+        description = "Покоряет горизонт"
+        state = "Покоряет горизонт в одиночку"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Одиночный режим"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+#The Multi Player Event
+[multi_player]
+    enabled = true
+
+    [[multi_player.presence]]
+        type = "PLAYING"
+        description = "Покоряет горизонт в {{server.name}} c {{server.players.count}} игроками"
+        state = "Покоряет горизонт совместно"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Сетевой режим"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+#The Realms Game Event
+[realms]
+    enabled = true
+
+    [[realms.presence]]
+        type = "PLAYING"
+        description = "Покоряет горизонт"
+        state = "Покоряет горизонт Realms"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Realms режим"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+
+#The Paused Event
+[paused]
+    enabled = true
+
+    [[paused.presence]]
+	type = "PLAYING"
+        description = "Использует остановку"
+        state = "Мир на паузе"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Пауза"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{player.name}}"
+        buttons = []
+
+#Fallback event for disabled events
+[generic]
+    enabled = true
+
+    [[generic.presence]]
+        type = "PLAYING"
+        description = "Покоряет миры HORIZON"
+        state = "Играет в HORIZON"
+        largeImageKey = ["mclogonew"]
+        largeImageText = "HORIZON — Игра"
+        smallImageKey = ["mclogo"]
+        smallImageText = "{{game.mods}} модов в HORIZON"
+        buttons = []
+
+
+#Custom Config Variables that you can use
+[custom]
+    enabled = true
+    variables = []
+
+#Dimension Information Overrides
+[dimension_overrides]
+    #Allows you to override the displayed values for dimensions
+    enabled = true
+
+    [[dimension_overrides.dimensions]]
+        name = "overworld"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Изучает тайны мира"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Верхнем мире"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "the_nether"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Cоседствует с чертями"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Незере"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "the_end"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Плавает в пустоте"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Энде"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "spellbladenext:glassocean"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Убегает от магистров шестилезвий"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Стеклянном океане"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "paradise_lost:paradise_lost"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Наслаждается по-райски"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Потерянном раю"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "graveyard:past"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Теряется в прошлом"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Прошлом"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "deeperdarker:otherside"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Пытается быть тише воды, ниже травы"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Другой стороне"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []
+
+    [[dimension_overrides.dimensions]]
+        name = "unseen_world:chimeric_darkness"
+
+        [[dimension_overrides.dimensions.presence]]
+            type = "PLAYING"
+            description = "Ищет выход"
+            state = ""
+            largeImageKey = ["mclogonew"]
+            largeImageText = "HORIZON — В Химерной тьме"
+            smallImageKey = ["mclogo"]
+            smallImageText = "{{player.name}}"
+            buttons = []

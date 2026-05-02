@@ -1,0 +1,59 @@
+{
+	id: "25E0347E0CF120E1"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "minecraft:diamond_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:netherite_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "archers:heavy_crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "archers:netherite_rapid_crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "archers:netherite_heavy_crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ item: "friendsandfoes:totem_of_illusion", weight: 0.8f }
+		{ item: "friendsandfoes:totem_of_freezing", weight: 0.8f }
+		{ count: 4, item: "illagerinvasion:platinum_sheet", weight: 0.7f }
+		{ count: 2, item: "illagerinvasion:hallowed_gem", weight: 0.7f }
+		{ item: "illagerinvasion:primal_essence", weight: 0.6f }
+		{ item: "illagerinvasion:lost_candle", weight: 0.8f }
+	]
+	title: "&7Обычная награда разгара"
+}

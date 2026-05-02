@@ -1,0 +1,109 @@
+[
+  {
+    "name": "Spellblades_and_Such",
+    "desc": "Spellblades_and_Such.",
+    "mods": "Spellblades_and_Such",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/effect/Hex"
+    },
+    "p": [
+      {
+        "k": ": \"Greetings, rogue mage. Pay us your dues or pay with your life. You have until the Hex expires.\"",
+        "v": ": \"Приветствую тебя, волшебник-изгой. Заплати нам данью или заплати нам своей жизнью. У тебя есть время до истечения срока действия нашего колдовства.\""
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/entity/Magus"
+    },
+    "p": [
+      {
+        "k": "Magus",
+        "v": "Барьер"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/entity/Magus"
+    },
+    "p": [
+      {
+        "k": "ARCANE",
+        "v": "АРКАНЫ"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/entity/Magus"
+    },
+    "p": [
+      {
+        "k": "FROST",
+        "v": "ХОЛОДА"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/entity/Magus"
+    },
+    "p": [
+      {
+        "k": "FIRE",
+        "v": "ОГНЯ"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/entity/Magus"
+    },
+    "p": [
+      {
+        "k": "' Barrier is weak to ",
+        "v": " Магуса уязвим к силе "
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/entity/Magus"
+    },
+    "p": [
+      {
+        "k": " power. Barrier Strength: ",
+        "v": ". Прочность барьера: "
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/items/TheAvatar"
+    },
+    "p": [
+      {
+        "k": " used to create this item determines its stats.",
+        "v": " для статистики предмета при создании, определяя её."
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/spellbladenext/items/SingularPurpose"
+    },
+    "p": [
+      {
+        "k": " used to create this item determines its stats.",
+        "v": " для статистики предмета при создании, определяя её."
+      }
+    ]
+  }
+]

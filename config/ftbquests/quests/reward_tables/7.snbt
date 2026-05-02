@@ -1,0 +1,15 @@
+{
+	id: "4E6743D52F0A467F"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ item: "betterarcheology:villager_fossil" }
+		{ item: "betterarcheology:ocelot_fossil" }
+		{ item: "betterarcheology:sheep_fossil" }
+		{ item: "betterarcheology:chicken_fossil" }
+		{ item: "betterarcheology:creeper_fossil" }
+		{ item: "betterarcheology:wolf_fossil" }
+		{ item: "betterarcheology:guardian_fossil" }
+	]
+	title: "&7Окаменевшая награда"
+}

@@ -1,0 +1,80 @@
+{
+  "itemGroup.archers.general": "Следопыты",
+  "item.archers.auto_fire_hook.description_1": "При натяжении автоматически выпускает стрелу.",
+  "item.archers.auto_fire_hook.description_2": "Накладывается к оружию дальнего боя на наковальне.",
+  "item.ranged_weapon.pull_time": "Скорость стрелы: %1$s",
+
+  "block.archers.archers_workbench": "Стол следопыта",
+  "block.archers.archers_workbench.hint": "Рабочее место для крестьянина следопыта.",
+  "entity.minecraft.villager.archery_artisan": "Следопыт",
+  "entity.minecraft.villager.archers:archery_artisan": "Следопыт",
+
+  "item.archers.auto_fire_hook": "Застёжка авто-стрельбы",
+
+  "item.archers.flint_spear": "Кремневое копьё",
+  "item.archers.iron_spear": "Железное копьё",
+  "item.archers.golden_spear": "Золотое копьё",
+  "item.archers.diamond_spear": "Алмазное копьё",
+  "item.archers.netherite_spear": "Незеритовое копьё",
+  "item.archers.aeternium_spear": "Этериевое копьё",
+  "item.archers.ruby_spear": "Рубиновое копьё",
+
+  "item.archers.archer_armor_head": "Капюшон следопыта",
+  "item.archers.archer_armor_chest": "Мантия следопыта",
+  "item.archers.archer_armor_legs": "Поножи следопыта",
+  "item.archers.archer_armor_feet": "Ботинки следопыта",
+
+  "item.archers.ranger_armor_head": "Капюшон егеря",
+  "item.archers.ranger_armor_chest": "Мантия егеря",
+  "item.archers.ranger_armor_legs": "Поножи егеря",
+  "item.archers.ranger_armor_feet": "Ботинки егеря",
+
+  "item.archers.netherite_ranger_armor_head": "Незеритовый капюшон егеря",
+  "item.archers.netherite_ranger_armor_chest": "Незеритовая мантия егеря",
+  "item.archers.netherite_ranger_armor_legs": "Незеритовые поножи егеря",
+  "item.archers.netherite_ranger_armor_feet": "Незеритовые ботинки егеря",
+
+  "item.archers.composite_longbow": "Композитный большой лук",
+  "item.archers.mechanic_shortbow": "Механический короткий лук",
+  "item.archers.royal_longbow": "Великий большой лук",
+  "item.archers.rapid_crossbow": "Лёгкий арбалет",
+  "item.archers.heavy_crossbow": "Тяжёлый арбалет",
+  "item.archers.netherite_shortbow": "Незеритовый короткий лук",
+  "item.archers.netherite_longbow": "Незеритовый большой лук",
+  "item.archers.netherite_rapid_crossbow": "Лёгкий незеритовый арбалет",
+  "item.archers.netherite_heavy_crossbow": "Тяжёлый незеритовый арбалет",
+  "item.archers.crystal_shortbow": "Кристальный короткий лук",
+  "item.archers.crystal_longbow": "Кристальный большой лук",
+  "item.archers.ruby_rapid_crossbow": "Рубиновый лёгкий арбалет",
+  "item.archers.ruby_heavy_crossbow": "Рубиновый тяжёлый арбалет",
+
+  "item.archers.archer_spell_book": "Руководство следопыта",
+
+  "spell.archers.power_shot.name": "Заряженная стрела",
+  "spell.archers.power_shot.description": "Пассивное умение: стрелы накладывают на цель метку следопыта на {effect_duration} секунд, увеличивая получаемый ею урон на 5%%, суммируясь до {effect_amplifier} раз.",
+  "effect.archers.hunters_mark": "Метка следопыта",
+  "effect.archers.hunters_mark.description": "Увеличивает урон, получаемый от всех типов источников, на 5%%",
+
+  "spell.archers.entangling_roots.name": "Спутанные корни",
+  "spell.archers.entangling_roots.description": "Вы вызываете корни, которые прорастают из земли в близлежащей области, замедляя врагов на {cloud_duration} секунд.",
+  "effect.archers.entangling_roots": "Спутанные корни",
+  "effect.archers.entangling_roots.description": "Уменьшает скорость передвижения",
+
+  "spell.archers.barrage.name": "Шквал",
+  "spell.archers.barrage.description": "Вы выпускаете множество стрел в быстром темпе.",
+
+  "spell.archers.magic_arrow.name": "Магическая стрела",
+  "spell.archers.magic_arrow.description": "Вы выпускаете магическую стрелу, пронзающую всех врагов на своём пути и наносящую {damage} урона каждой цели.",
+
+  "advancements.rpg_series.path_choose_archer.title": "Путь стрельбища",
+  "advancements.rpg_series.path_choose_archer.description": "Создайте руководство следопыта",
+
+  "advancements.rpg_series.spell_novice_archer.title": "Смертельный выстрел",
+  "advancements.rpg_series.spell_novice_archer.description": "Получите своё первое умение следопыта",
+
+  "advancements.rpg_series.spell_master_archer.title": "Баллистический эксперт",
+  "advancements.rpg_series.spell_master_archer.description": "Получите все умения следопыта",
+
+  "advancements.rpg_series.obtain_arrow.title": "Путь следопыта",
+  "advancements.rpg_series.obtain_arrow.description": "Получите стрелу"
+}

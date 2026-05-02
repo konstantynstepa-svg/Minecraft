@@ -1,0 +1,7 @@
+{
+	id: "58C542FB8069D52D"
+	loot_size: 1
+	order_index: 34
+	rewards: [{ count: 3, item: "spellbladenext:spelloil" }]
+	title: "&dНаграда грифелей"
+}

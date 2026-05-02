@@ -1,0 +1,37 @@
+{
+	id: "14BE708219B44B75"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "minecraft:diamond_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "archers:heavy_crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ item: "illagerinvasion:horn_of_sight", weight: 0.8f }
+		{ count: 9, item: "illagerinvasion:platinum_chunk", weight: 0.7f }
+	]
+	title: "&7Маленькая награда разгара"
+}

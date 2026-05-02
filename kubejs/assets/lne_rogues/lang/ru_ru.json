@@ -1,0 +1,29 @@
+{
+  "item.lne_rogues.ender_dragon_dagger": "Жало пустоты",
+  "item.lne_rogues.ender_dragon_sickle": "Драконий серп",
+  "item.lne_rogues.ender_dragon_glaive": "Эндер-клык",
+  "item.lne_rogues.ender_dragon_double_axe": "Драконий коготь",
+
+  "item.lne_rogues.elder_guardian_dagger": "Рифовый кинжал",
+  "item.lne_rogues.elder_guardian_sickle": "Бездонный жнец",
+  "item.lne_rogues.elder_guardian_glaive": "Клык морского змея",
+  "item.lne_rogues.elder_guardian_double_axe": "Приливной клевер",
+
+  "item.lne_rogues.wither_dagger": "Похититель душ",
+  "item.lne_rogues.wither_sickle": "Иссушённый жнец",
+  "item.lne_rogues.wither_glaive": "Иссушённая глефа",
+  "item.lne_rogues.wither_double_axe": "Иссушённая двуручная секира",
+
+  "item.lne_rogues.glacial_dagger": "Осколок холода",
+  "item.lne_rogues.glacial_sickle": "Замёрзший жнец",
+  "item.lne_rogues.glacial_glaive": "Замёрзший клык",
+  "item.lne_rogues.glacial_double_axe": "Ледниковый клевер",
+
+  "spell.lne_rogues.second_wind.name": "§5Второе дыхание",
+  "spell.lne_rogues.second_wind.description": "В течение {effect_duration} секунд Вы восстанавливаете 10-35%% от недостающего здоровья за каждые 2 секунды. Вы также получаете 20%% от максимального здоровья в виде сердечек поглощения.",
+  "effect.lne_rogues.second_wind": "Второе дыхание",
+  "effect.lne_rogues.second_wind.description": "При применении дарует 20% от своего максимального здоровья в виде сердечек поглощения. Каждые 2 секунды восстанавливает 10-35% недостающего здоровья.",
+
+  "spell.lne_rogues.dancing_dagger.name": "§5Пляшущий кинжал",
+  "spell.lne_rogues.dancing_dagger.description": "Вы бросаете своё оружие в цель, нанося {damage} урона. Ваше оружие может отскочить {ricochet} раз."
+}

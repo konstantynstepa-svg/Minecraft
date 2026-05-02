@@ -1,0 +1,16 @@
+{
+	id: "6F7C28E88C229166"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ count: 2, item: "mythicupgrades:ruby_ingot" }
+		{ count: 2, item: "mythicupgrades:topaz_ingot" }
+		{ count: 2, item: "mythicupgrades:peridot_ingot" }
+		{ count: 2, item: "mythicupgrades:jade_ingot" }
+		{ count: 2, item: "mythicupgrades:aquamarine_ingot" }
+		{ count: 2, item: "mythicupgrades:sapphire_ingot" }
+		{ count: 2, item: "mythicupgrades:ametrine_ingot" }
+		{ count: 4, item: "mythicupgrades:necoium_ingot", weight: 1.1f }
+	]
+	title: "&bНаграда мифических слитков"
+}

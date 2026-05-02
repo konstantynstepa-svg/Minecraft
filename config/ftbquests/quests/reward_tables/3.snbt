@@ -1,0 +1,49 @@
+{
+	id: "27528AC25E0EE0BF"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 32, item: "minecraft:oak_log" }
+		{ count: 96, item: "minecraft:oak_planks" }
+		{ count: 128, item: "minecraft:cobblestone" }
+		{ count: 8, item: "minecraft:raw_iron" }
+		{ count: 16, item: "minecraft:iron_ingot" }
+		{ count: 2, item: "minecraft:enchanted_golden_apple", weight: 0.8f }
+		{ count: 2, item: "minecraft:golden_apple" }
+		{ count: 8, item: "minecraft:raw_gold" }
+		{ count: 16, item: "minecraft:gold_ingot" }
+		{ count: 6, item: "minecraft:diamond", weight: 0.8f }
+		{ item: "minecraft:netherite_scrap", weight: 0.8f }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			count: 2
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:strong_healing"
+				}
+			}
+		}
+		{ count: 2, item: "minecraft:iron_block" }
+		{
+			item: {
+				Count: 1
+				id: "betterarcheology:diamond_brush"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 0.9f
+		}
+	]
+	title: "&3Обычная награда "
+}

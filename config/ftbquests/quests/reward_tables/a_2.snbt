@@ -1,0 +1,12 @@
+{
+	id: "767CA183D3D7A178"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{ count: 8, item: "minecraft:emerald" }
+		{ count: 12, item: "minecraft:emerald", weight: 0.9f }
+		{ count: 16, item: "minecraft:emerald", weight: 0.8f }
+		{ count: 24, item: "minecraft:emerald", weight: 0.7f }
+	]
+	title: "&aОсыпающая награда"
+}

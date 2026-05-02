@@ -1,0 +1,15 @@
+{
+	id: "4ACD4FCFE3EF7007"
+	loot_size: 1
+	order_index: 23
+	rewards: [{
+		item: {
+			Count: 1
+			id: "patchouli:guide_book"
+			tag: {
+				"patchouli:book": "patchouli:horizon"
+			}
+		}
+	}]
+	title: "&5Награда знаний"
+}

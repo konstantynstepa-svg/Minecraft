@@ -1,0 +1,32 @@
+[
+  {
+    "name": "More_RPG_Library",
+    "desc": "More_RPG_Library.",
+    "mods": "More_RPG_Library",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "net/more_rpg_classes/damage/BleedingDamageSource"
+    },
+    "p": [
+      {
+        "k": " has bled out",
+        "v": " умер от кровопотери"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "net/more_rpg_classes/damage/MoltenDamageSource"
+    },
+    "p": [
+      {
+        "k": " has melted",
+        "v": " сплавился от расколотой брони"
+      }
+    ]
+  }
+]

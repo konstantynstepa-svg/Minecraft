@@ -1,0 +1,64 @@
+{
+    "name": "Ритуал наполнения",
+    "icon": "betterend:infusion_pedestal",
+    "read_by_default": true,
+    "category": "betterend:rituals",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Наполните предметы силой стихий."
+        },
+        {
+            "type": "crafting",
+            "title": "Подготовка структуры",
+            "text": "Сначала необходимо изготовить $(bold)пьедестал наполнения$() и 8 пьедесталов $(bold)любого$() другого типа.",
+            "recipe": "betterend:infusion_pedestal"
+        },
+        {
+            "type": "image",
+            "text": "Затем разместите пьедестал наполнения в центре, а остальные вокруг него.",
+            "border": true,
+            "images": [
+                "betterend:textures/images/infusion_ritual/infusion_ritual_start.png",
+                "betterend:textures/images/infusion_ritual/infusion_ritual_full.png"
+            ]
+        },
+        {
+            "type": "image",
+            "title": "Наполнение",
+            "text": "Когда структура ритуала готова, можно приступать к наполнению.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/infusion_ritual/ritual_structure.png"
+            ]
+        },
+        {
+            "type": "image",
+            "text": "Поместите основной ингредиент в $(bold)пьедестал наполнения$() и катализаторы в другие.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/infusion_ritual/ritual_ready.png"
+            ]
+        },
+        {
+            "type": "text",
+            "text": "Вы можете посмотреть рецепты с $(l:https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)REI$(/l).$(br2)Чтобы начать наполнение, просто поместите основной ингредиент в последнюю ячейку или щёлкните ПКМ по $(bold)пьедесталу наполнения$()."
+        },
+        {
+            "type": "image",
+            "text": "Дождитесь завершение ритуала.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/infusion_ritual/ritual_started.png"
+            ]
+        },
+        {
+            "type": "image",
+            "text": "И заберите результат.",
+            "border": false,
+            "images": [
+                "betterend:textures/images/infusion_ritual/ritual_finished.png"
+            ]
+        }
+    ]
+}

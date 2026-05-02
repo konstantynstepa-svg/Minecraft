@@ -1,0 +1,175 @@
+[
+  {
+    "name": "Aquamirae",
+    "desc": "Aquamirae.",
+    "mods": "Aquamirae",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"Entry #12\n\nLast afternoon, Captain Cornelia went to the seabed in search of any additional resources. There are rumors among the crew that the real subject of her expedition is something else.\"}",
+        "v": "{\"text\":\"Запись #12\u000A\u000AПрошлым днём капитан Корнелия отправилась на морское дно в поисках каких-либо ресурсов. Среди экипажа ходят слухи, что истинная цель её экспедиции - нечто другое.\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"More than a day has passed since the captain's dive. She was wearing the only diving suit we had, so we couldn't help her in any way. Worst of all, she had the master key with her. As our hopes of rescue dwindle, the threat of rebellion grows.\"}",
+        "v": "{\"text\":\"Прошло больше суток с момента погружения капитана. На ней был единственный водолазный костюм, который у нас был, поэтому мы ничем не могли ей помочь. Хуже всего то, что у неё был с собой ключ. Бунт был всё ближе.\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "Pillagers Ship Logbook",
+        "v": "Корабельный журнал разбойников"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "Unknown",
+        "v": "Неизвестен"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"Entry #34\n\nThese beasts from the depths prowl for someone to devour... One of those critters has already eaten our midshipman... Swallowed him whole along with his crossbow.\"}",
+        "v": "{\"text\":\"Запись #34\u000A\u000AЭти чудовища из глубин рыщут кого-нибудь, чтобы сожрать... Одна из этих тварей уже съела нашего мичмана... Проглотила его целиком вместе с арбалетом.\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"Entry #35\n\nWe are waiting in vain for rescue... No one will come to help us, we have to survive on our own. Today the construction of the fort from parts of the ship was completed. In any case, she could no longer plow the seas ever again.\"}",
+        "v": "{\"text\":\"Запись #35\u000A\u000AМы тщетно ждём спасения... Никто не придёт к нам на помощь, мы должны выжить сами. Сегодня строительство аванпоста из частей корабля было завершено. В любом случае, он больше не сможет бороздить морские просторы.\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"extra\":[{\"text\":\"Entry #36\n\nWe are no longer able to heat the fort, resources are running out. \"},{\"color\":\"dark_green\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"extra\":[{\"color\":\"green\",\"text\":\"Underground shelter\"},{\"text\":\"\n  There are more structures\n  underneath the ice... Looks\n  like I have to go down to\n  these terrible fish...\"}],\"text\":\"\"}},\"text\":\"Part of the crew began to dig a shelter underground\"},{\"text\":\". It is the only way we have a chance not to freeze to death.\"}],\"text\":\"\"}",
+        "v": "{\"extra\":[{\"text\":\"Запись #36\u000A\u000AМы больше не можем обогревать аванпост, наши ресурсы на исходе. \"},{\"color\":\"dark_green\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"extra\":[{\"color\":\"green\",\"text\":\"Подземное убежище\"},{\"text\":\"\u000A  Под ледяным покровом есть\u000A  и другие сооружения... Похоже,\u000A  мне придётся спуститься к\u000A  этим ужасным рыбам...\"}],\"text\":\"\"}},\"text\":\"Часть команды начала рыть под землёй убежище\"},{\"text\":\". Только так у нас появится шанс не замёрзнуть.\"}],\"text\":\"\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"Entry #37\n\nWe hid our supplies and valuable cargo underground. But Poseidon cursed us, and during the storm the lieutenant washed away into the sea... Along with master keys.\"}",
+        "v": "{\"text\":\"Запись #37\u000A\u000AМы спрятали наши припасы и ценные ресурсы под землёй. Но Посейдон проклял нас, и во время шторма лейтенанта смыло в море... Вместе с ключами.\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"extra\":[{\"text\":\"The hope remains that we could possibly find \"},{\"color\":\"dark_green\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"extra\":[{\"color\":\"green\",\"text\":\"Cargo keys\"},{\"text\":\"\n  Without the keys, I will not\n  be able to receive the\n  most valuable cargo. I need\n  to find other ships nearby.\"}],\"text\":\"\"}},\"text\":\"similar keys on other ships of our fleet\"},{\"text\":\", which have suffered the same fate as us.\"}],\"text\":\"\"}",
+        "v": "{\"extra\":[{\"text\":\"Остаётся надежда, что мы сможем найти \"},{\"color\":\"dark_green\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"extra\":[{\"color\":\"green\",\"text\":\"Грузовые ключи\"},{\"text\":\"\u000A  Без ключей я не смогу\u000A  получить самый ценный груз. Мне нужно\u000A  найти другие корабли поблизости.\"}],\"text\":\"\"}},\"text\":\"аналогичные ключи на других судах нашего флота\"},{\"text\":\", которых постигла та же участь, что и нас.\"}],\"text\":\"\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "Pillagers Outpost Logbook",
+        "v": "Журнал аванпоста разбойников"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"Entry #41\n\nIn these cursed lands there you can't find shelter even under the ice and the thickness of the earth... Some creatures that look like eels crawled out of the depths of the underworld, depriving us of the opportunity \"}",
+        "v": "{\"text\":\"Запись #41\u000A\u000AВ этих проклятых землях не найти укрытия даже подо льдом и слоем земли... Какие-то существа, похожие на угрей, выползли из глубин подземного мира, лишив нас возможности \"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"to return back to the surface.\n\nOnly the mistress of the moon knows how long shall we last... At all events, our hopes of seeing sunlight had all but vanished. This place will become our grave, our eternal tomb. For us and that damned rune...\"}",
+        "v": "{\"text\":\"вернуться обратно на поверхность.\u000A\u000AТолько госпожа Луна знает, как долго мы продержимся... Во всяком случае, наши надежды увидеть солнечный свет практически исчезли. Это место станет нашей могилой, нашей извеченой могилой...\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"Last Entry\n\nIt whispers to me, whispers inside my head the secrets of ice and snow... Ice... Now we are chained in ice forever...\n\nI suppose a similar fate awaits the crew that set out in search of the fire rune... I wonder if they made it\"}",
+        "v": "{\"text\":\"Последняя запись\u000A\u000AОн шепчет мне, шепчет в моей голове секреты льда и снега... Лёд... Теперь мы навеки закованы во льду...\u000A\u000AПолагаю, такая же судьба ожидает команду, отправившуюся на поиски руны огня...\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "{\"text\":\"to the Great Dark Forest valley. Though it doesn't really matter now...\"}",
+        "v": "{\"text\":\"Интересно, добрались ли они в долину великого тёмного леса. Хотя сейчас это уже не имеет значения...\"}"
+      }
+    ]
+  },
+  {
+    "t": {
+      "name": "com/obscuria/aquamirae/registry/AquamiraeItems"
+    },
+    "p": [
+      {
+        "k": "Pillagers Shelter Logbook",
+        "v": "Журнал убежища разбойников"
+      }
+    ]
+  }
+]

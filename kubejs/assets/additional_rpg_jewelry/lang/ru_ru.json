@@ -1,0 +1,61 @@
+{
+  "itemGroup.additional_rpg_jewelry.general": "Дополнительные изделия",
+
+  "item.additional_rpg_jewelry.cactea_ring": "Кактусовое кольцо",
+  "item.additional_rpg_jewelry.dripstone_necklace": "Капельное ожерелье",
+
+  "item.additional_rpg_jewelry.sky_ring": "Воздушное кольцо",
+  "item.additional_rpg_jewelry.netherite_sky_ring": "Незеритовое воздушное кольцо",
+  "item.additional_rpg_jewelry.sky_necklace": "Воздушное ожерелье",
+  "item.additional_rpg_jewelry.netherite_sky_necklace": "Незеритовое воздушное ожерелье",
+  "item.additional_rpg_jewelry.earth_ring": "Горное кольцо",
+  "item.additional_rpg_jewelry.netherite_earth_ring": "Незеритовое горное кольцо",
+  "item.additional_rpg_jewelry.earth_necklace": "Горное ожерелье",
+  "item.additional_rpg_jewelry.netherite_earth_necklace": "Незеритовое горное ожерелье",
+  "item.additional_rpg_jewelry.ocean_ring": "Океаническое кольцо",
+  "item.additional_rpg_jewelry.netherite_ocean_ring": "Незеритовое океаническое кольцо",
+  "item.additional_rpg_jewelry.ocean_necklace": "Океаническое ожерелье",
+  "item.additional_rpg_jewelry.netherite_ocean_necklace": "Незеритовое океаническое ожерелье",
+  "item.additional_rpg_jewelry.rage_ring": "Руническое кольцо викинга",
+  "item.additional_rpg_jewelry.netherite_rage_ring": "Незеритовое руническое кольцо викинга",
+  "item.additional_rpg_jewelry.rage_necklace": "Руническое ожерелье викинга",
+  "item.additional_rpg_jewelry.netherite_rage_necklace": "Незеритовое руническое ожерелье викинга",
+
+  "item.additional_rpg_jewelry.bear_school_medallion": "Медальон медвежьей школы",
+  "item.additional_rpg_jewelry.bear_school_medallion.lore": "Создан на Хаэрн Кадух, Арнагхадом.",
+  "item.additional_rpg_jewelry.cat_school_medallion": "Медальон кошачьей школы",
+  "item.additional_rpg_jewelry.cat_school_medallion.lore": "Создан в цитадели Стигга, Гезрасом.",
+  "item.additional_rpg_jewelry.griffin_school_medallion": "Медальон грифоновой школы",
+  "item.additional_rpg_jewelry.griffin_school_medallion.lore": "Создан в Каэр Серене, Эрландом из Ларвика.",
+  "item.additional_rpg_jewelry.wolf_school_medallion": "Медальон волчьей школы",
+  "item.additional_rpg_jewelry.wolf_school_medallion.lore": "Создан в Каэр Морхене, Весемиром.",
+  "item.additional_rpg_jewelry.silver_sapphire_ring": "Серебряное сапфировое кольцо",
+  "item.additional_rpg_jewelry.steel_jade_ring": "Стальное нефритовое кольцо",
+  "item.additional_rpg_jewelry.meteorite_silver_sapphire_ring": "Метеоритовое серебрянное сапфировое кольцо",
+  "item.additional_rpg_jewelry.dark_steel_jade_ring": "Тёмное стальное нефритовое кольцо",
+
+  "item.additional_rpg_jewelry.unique_rage_ring": "ᛈᛦᛋ",
+  "item.additional_rpg_jewelry.unique_rage_ring.lore": "Это кольцо обладает пугающей аурой. Кто же в силах прочитать эти руны?",
+  "item.additional_rpg_jewelry.unique_rage_necklace": "Кулон Свальблода",
+  "item.additional_rpg_jewelry.unique_rage_necklace.lore": "Он оставил своим приверженцам всего одну заповедь: убивай.",
+
+  "item.additional_rpg_jewelry.unique_earth_ring": "Глубинное обсидиановое кольцо",
+  "item.additional_rpg_jewelry.unique_earth_ring.lore": "Выковано глубоко в пещерах, возможно, дварфами?",
+  "item.additional_rpg_jewelry.unique_earth_necklace": "Обсидиановый цветок",
+  "item.additional_rpg_jewelry.unique_earth_necklace.lore": "Он такой тяжёлый, чересчур тяжёлый.",
+
+  "item.additional_rpg_jewelry.unique_ocean_ring": "Кольцо Посейдона",
+  "item.additional_rpg_jewelry.unique_ocean_ring.lore": "Мощное кольцо, управляющее морскими приливами!",
+  "item.additional_rpg_jewelry.unique_ocean_necklace": "Потерянное ожерелье Атлантиды",
+  "item.additional_rpg_jewelry.unique_ocean_necklace.lore": "Утраченный артефакт забытой цивилизации.",
+
+  "item.additional_rpg_jewelry.unique_sky_ring": "Занитовое эфирное кольцо",
+  "item.additional_rpg_jewelry.unique_sky_ring.lore": "Создано из священного дерева в раю.",
+  "item.additional_rpg_jewelry.unique_sky_necklace": "Занитовая эфирная подвеска",
+  "item.additional_rpg_jewelry.unique_sky_necklace.lore": "Выкована валькириями в раю.",
+
+  "item.additional_rpg_jewelry.vampire_ring": "Кольцо Региса",
+  "item.additional_rpg_jewelry.vampire_ring.lore": "Мне нужна кровь...",
+  "item.additional_rpg_jewelry.vampire_necklace": "Ожерелье Грашахам",
+  "item.additional_rpg_jewelry.vampire_necklace.lore": "Зачем я был пробуждён из гробницы?"
+}

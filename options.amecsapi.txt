@@ -1,0 +1,1 @@
+key_modifiers_keybinds.bettercombat.toggle_mine_with_weapons:1,0,0

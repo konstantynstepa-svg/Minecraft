@@ -1,0 +1,29 @@
+{
+	id: "3FB282FE9E7E8A5E"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ count: 2, item: "loot_n_explore:watermelon_drink" }
+		{ item: "loot_n_explore:vital_drink", weight: 0.8f }
+		{ count: 2, item: "loot_n_explore:apple_juice" }
+		{ count: 2, item: "loot_n_explore:orange_juice" }
+		{ count: 2, item: "loot_n_explore:sweet_berry_punch" }
+		{ count: 2, item: "loot_n_explore:blue_berry_punch" }
+		{ count: 2, item: "loot_n_explore:potato_soup" }
+		{ count: 2, item: "loot_n_explore:chorus_extract" }
+		{ count: 2, item: "loot_n_explore:malt_extract" }
+		{ count: 2, item: "loot_n_explore:enchanted_ale" }
+		{ count: 2, item: "loot_n_explore:sweet_chilli" }
+		{ count: 2, item: "loot_n_explore:green_chilli" }
+		{ count: 2, item: "loot_n_explore:hot_chilli" }
+		{ count: 2, item: "loot_n_explore:hot_chocolate" }
+		{ count: 2, item: "loot_n_explore:holy_water" }
+		{ count: 2, item: "loot_n_explore:fruit_icewater" }
+		{ count: 2, item: "loot_n_explore:beet_rootbeer" }
+		{ item: "loot_n_explore:espresso", weight: 0.8f }
+		{ item: "loot_n_explore:forrest_spirit", weight: 0.8f }
+		{ item: "loot_n_explore:wizards_elixir", weight: 0.8f }
+		{ count: 2, item: "loot_n_explore:waldmeister" }
+	]
+	title: "&6Награда боевых напитков"
+}

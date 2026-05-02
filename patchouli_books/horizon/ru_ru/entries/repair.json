@@ -1,0 +1,28 @@
+{
+    "name": "Простая починка",
+    "icon": "dungeonnowloading:mending_table",
+    "read_by_default": true,
+    "category": "patchouli:more",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Дурит... Это $(#555555)$(bold)необычный камушек$(), позволяющий чинить почти $(#FFAA00)$(strike)любые предметы$() на ремонтном столе.$(br2)Его можно получить, одолев $(#9A5CC6)рассадника хаоса$(), или же добыть в $(#B4684D)лабиринте$()..."
+        },
+        {
+            "type": "crafting",
+            "title": "Создание стола",
+            "text": "Используя дурит на $(#9A5CC6)$(bold)ремонтном столе$(), можно чинить почти любые $(#FFAA00)предметы$(), какие $(#00AA00)$(bold)Вам вздумаются$()...",
+            "recipe": "dungeonnowloading:mending_table"
+        },
+        {
+            "type": "crafting",
+            "title": "Простая добыча",
+            "text": "А эта невероятная $(#AAAAAA)кирка$() позволит Вам $(#00AAAA)$(bold)добывать алмазы$(), но вместо них вы $(#2CBAA8)будете$() по итогу получать $(#21497B)$(bold)дурит для ремонта$()...",
+            "recipe": "dungeonnowloading:tools/mendstone_pickaxe"
+        },
+        {
+            "type": "empty",
+            "draw_filler": false
+        }
+    ]
+}

@@ -1,0 +1,73 @@
+{
+    "name": "Музей существ",
+    "icon": "mobs_of_mythology:chupacabra_meat",
+    "read_by_default": true,
+    "category": "patchouli:mobs",
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(#555555)$(italic)Эти существа$() — $(#AA0000)$(bold)живое наследие$(), они словно $(#9A5CC6)$(underline)из другой эпохи$().$(br2)Их существование несёт в себе $(#FF5555)прошлое$(), и возможно, они $(#FFAA00)$(bold)настолько стары$(), что Вы ещё $(#AA0000)молоды$()..."
+        },
+        {
+            "type": "entity",
+            "entity": "mobs_of_mythology:kobold",
+            "scale": 0.9,
+            "name": "Кобольд",
+            "text": "Он $(#55FF55)$(italic)миролюбив$(), $(#AAAAAA)$(underline)бесполезен$(), $(#FF5555)$(bold)слаб$() и $(#555555)$(italic)труслив$()."
+        },
+        {
+            "type": "entity",
+            "entity": "mobs_of_mythology:kobold_warrior",
+            "scale": 0.9,
+            "name": "Кобольд-воин",
+            "text": "Он $(#FF5555)$(bold)агрессивен$(), $(#AA0000)силён$() и $(underline)не оставит Вас в покое$()."
+        },
+        {
+            "type": "entity",
+            "entity": "mobs_of_mythology:sporeling",
+            "scale": 0.6,
+            "name": "Спорыш",
+            "text": "Он $(#55FF55)$(italic)миролюбив$(), даёт $(#5555FF)$(bold)полезные советы$() на $(#AA0000)все случаи жизни$()."
+        },
+        {
+            "type": "entity",
+            "entity": "mobs_of_mythology:chupacabra",
+            "scale": 0.4,
+            "name": "Чупакабра",
+            "text": "Она $(#FF5555)$(bold)агрессивна$(), $(#AA0000)$(italic)вкусна как мясо$() и является $(#5555FF)$(bold)$(underline)главным врагом$() $(#971607)дракончиков$()."
+        },
+        {
+            "type": "entity",
+            "entity": "mobs_of_mythology:drake",
+            "scale": 0.3,
+            "name": "Дракончик",
+            "text": "Он $(#55FF55)$(italic)миролюбив$(), $(#AA0000)силён$() и может стать $(#00AA00)$(underline)Вашим лучшим другом$()."
+        },
+        {
+            "type": "entity",
+            "entity": "mobs_of_mythology:automaton",
+            "scale": 0.7,
+            "name": "Автоматон",
+            "text": "Он $(#55FF55)$(italic)миролюбив$(), $(#AA0000)очень силён$() и может стать $(#00AA00)$(underline)Вашим лучшим другом$()."
+        },
+        {
+            "type": "text",
+            "title": "Поиск существ",
+            "text": "Кобольдов и кобольдов-воинов $(#47A036)$(italic)можно$() найти $(underline)$(#FFAA00)почти везде$(), но чаще всего — в $(#00AA00)джунглях$() и $(#21497B)болотах$().$(br2)Спорышей можно $(italic)$(bold)$(#FFAA00)найти$() в $(#971607)грибных местах$(), чупакабр — на $(#47A036)равнинах$(), а дракончиков — в $(#B4684D)пустошах$()."
+        },
+        {
+            "type": "image",
+            "text": "Автоматонов нужно $(#FFAA00)$(strike)создавать$() или $(italic)$(#AA00AA)искать$() структуры с $(underline)$(#AAAAAA)макетом$().",
+            "border": true,
+            "title": "Древность бронзы",
+            "images": [
+                "patchouli:textures/gui/automaton.png"
+            ]
+        },
+        {
+            "type": "text",
+            "title": "Дружба",
+            "text": "Не $(underline)$(#AA00AA)стоит забывать$(), что автоматоны и дракончики — $(bold)$(#47A036)верные друзья$().$(br2)Достаточно дать автоматонам пару $(#FFAA00)шестерёнок$(), и они будут преданно $(bold)$(#AAAAAA)защищать$() Вас.$(br2)А дракончики станут $(#47A036)верными$() питомцами, если Вы $(#9A5CC6)$(underline)накормите$() их $(#971607)$(italic)мясом$() чупакабры."
+        }
+    ]
+}

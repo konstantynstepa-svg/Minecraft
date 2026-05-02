@@ -1,0 +1,48 @@
+{
+  "item.lne_wizards.staff_everfrost": "Вечно-ледяной посох",
+  "passive.lne_wizards.everfrost_staff": "Пассивно: Кромочный холод",
+  "passive.lne_wizards.everfrost_staff_1": "Умения накладывают эффект заморозки на цель и накапливают такты заморозки после нанесения урона.",
+  "passive.lne_wizards.everfrost_staff_2": "Эффект также накладывается на ближайшие цели вокруг основной.",
+
+  "item.lne_wizards.staff_netherflame": "Незерско-пламенный посох",
+  "passive.lne_wizards.netherflame_staff": "Пассивно: Воспитанный пиромант",
+  "passive.lne_wizards.netherflame_staff_1": "Вы получаете ускорение умений, атакуя горящие цели.",
+  "passive.lne_wizards.netherflame_staff_2": "Также огненные такты накладываются на ближайшие цели вокруг основной.",
+
+  "item.lne_wizards.staff_arcane_dragon": "Драконий-аркановый посох",
+  "passive.lne_wizards.dragon_staff": "Пассивно: Точность арканы",
+  "passive.lne_wizards.dragon_staff_1": "С каждым умением, наносящим урон, Вы становитесь сильнее в зависимости от соответствующей цели.",
+  "passive.lne_wizards.dragon_staff_2": "Увеличивает шанс критического умения и урона арканы.",
+  "effect.lne_wizards.arcane_precision": "Точность арканы",
+  "effect.lne_wizards.arcane_precision.description": "Шанс критического умения и урона арканы увеличивается.",
+
+  "item.lne_wizards.staff_tidecaller": "Приливной посох",
+  "passive.lne_wizards.tidecaller_staff": "Пассивно: Течение воды",
+  "passive.lne_wizards.tidecaller_staff_1": "Вы исцеляете ближайших союзников, накладывая умения на цели.",
+  "passive.lne_wizards.tidecaller_staff_2": "Если Ваше здоровье опускается ниже 20%, Вы получаете дополнительную силу умений воды для своего урона.",
+
+  "item.lne_wizards.staff_seismic": "Сейсмический посох",
+  "passive.lne_wizards.seismic_staff": "Пассивно: Осколки обсидиана",
+  "passive.lne_wizards.seismic_staff_1": "Вы пораждаете вокруг острые осколки обсидиана, наносящие урон ближайшим целям.",
+  "passive.lne_wizards.seismic_staff_2": "Слегка увеличивает Вашу броню.",
+  "effect.lne_wizards.obsidian_shards": "Осколки обсидиана",
+  "effect.lne_wizards.obsidian_shards.description": "Порождает вокруг острые осколки обсидиана, наносящие урон ближайшим целям и увеличивает броню.",
+
+  "item.lne_wizards.staff_zephyrwing": "Зефервинговый посох",
+  "passive.lne_wizards.zephyrwing_staff": "Пассивно: Зефервинговая скорость",
+  "passive.lne_wizards.zephyrwing_staff_1": "Ваш шанс нанести критический урон увеличивается при использовании умений.",
+  "passive.lne_wizards.zephyrwing_staff_2": "Также увеличивается Ваша скорость передвижения.",
+  "effect.lne_wizards.zephyrs_speed": "Зефервинговая скорость",
+  "effect.lne_wizards.zephyrs_speed.description": "Увеличивает шанс критического урона и скорость передвижения.",
+
+  "spell.lne_wizards.arcane_starfall.name": "§5Падающая звезда",
+  "spell.lne_wizards.arcane_starfall.description": "Вы призываете падающую звезду астрала, наносящую {damage} урона умений арканы. Расходует все заряды арканы.",
+  
+  "spell.lne_wizards.fire_flamerush.name": "§5Пламенный порыв",
+  "spell.lne_wizards.fire_flamerush.description": "Вы заряжаетесь теплом, увеличивая свою скорость передвижения и сжигая цели на своём пути.",
+  "effect.lne_wizards.flame_rush": "Пламенный порыв",
+  "effect.lne_wizards.flame_rush.description": "Увеличивает скорость передвижения и сжигает ближайшие цели на пути.",
+  
+  "spell.lne_wizards.frost_ray.name": "§5Луч холода",
+  "spell.lne_wizards.frost_ray.description": "Вы используете луч холода, наносящий {damage} урона умений холода и замедляющий цели."
+}

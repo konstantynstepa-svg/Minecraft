@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Farmers_Knives",
+    "desc": "Farmers_Knives.",
+    "mods": "Farmers_Knives",
+    "authors": "Zt193",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "t": {
+      "name": "com/ianm1647/farmersknives/FarmersKnives"
+    },
+    "p": [
+      {
+        "k": "itemGroup.farmersknives.group",
+        "v": "Farmers Knives"
+      }
+    ]
+  }
+]
